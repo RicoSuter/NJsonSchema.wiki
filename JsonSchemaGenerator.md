@@ -2,22 +2,32 @@ TODO
 
 ## Supported attributes
 
-`Newtonsoft.Json.JsonPropertyAttribute`
-`System.Runtime.Serialization.DataMemberAttribute`
+### The property `name`
+
+- `Newtonsoft.Json.JsonPropertyAttribute`
+- `System.Runtime.Serialization.DataMemberAttribute`
 
 One of the attributes define the name of the property (`JsonPropertyAttribute` wins). 
+
+### Define required properties
 
 `System.ComponentModel.DataAnnotations.RequiredAttribute`
 
 Adds the property to the list of required properties. 
 
+### The property `pattern`
+
 `System.ComponentModel.DataAnnotations.RegularExpressionAttribute`
 
 Sets the `pattern` regex validation field for the property. 
 
+### The `minimum` and `maximum` fields
+
 `System.ComponentModel.DataAnnotations.RangeAttribute`
 
 Sets the `minimum` and `maximum` validation fields of the property. 
+
+### The property description
 
 `System.ComponentModel.DescriptionAttribute`
 
