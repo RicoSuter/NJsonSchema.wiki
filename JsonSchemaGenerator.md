@@ -11,25 +11,25 @@ One of the attributes define the name of the property (`JsonPropertyAttribute` w
 
 **The property description**
 
-`System.ComponentModel.DescriptionAttribute`
+- `System.ComponentModel.DescriptionAttribute`
 
 Sets the `description` field of the property. Wins over an existing XML documentation for the property. 
 
 **Define required properties**
 
-`System.ComponentModel.DataAnnotations.RequiredAttribute`
+- `System.ComponentModel.DataAnnotations.RequiredAttribute`
 
 Adds the property to the list of required properties. 
 
 **The property validation pattern/regex**
 
-`System.ComponentModel.DataAnnotations.RegularExpressionAttribute`
+- `System.ComponentModel.DataAnnotations.RegularExpressionAttribute`
 
 Sets the `pattern` regex validation field for the property. 
 
 **The minimum and maximum values**
 
-`System.ComponentModel.DataAnnotations.RangeAttribute`
+- `System.ComponentModel.DataAnnotations.RangeAttribute`
 
 Sets the `minimum` and `maximum` validation fields of the property. 
 
