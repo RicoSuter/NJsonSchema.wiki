@@ -1,3 +1,4 @@
+TODO
 
 ## Supported attributes
 
@@ -28,6 +29,6 @@ Sets the `description` field of the property. Wins over an existing XML document
 
 Only the properties "InnerException", "Message", "Source", "StackTrace" are generated. 
 
-**object and JObect:**
+**object and JObject:**
 
 Handled as any type (JSON type 'Object' and `AllowAdditionalProperties = true`).
