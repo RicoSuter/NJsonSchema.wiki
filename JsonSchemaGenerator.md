@@ -21,13 +21,13 @@ Sets the `description` field of the property. Wins over an existing XML document
 
 Adds the property to the list of required properties. 
 
-**The property `pattern`**
+**The property validation pattern/regex**
 
 `System.ComponentModel.DataAnnotations.RegularExpressionAttribute`
 
 Sets the `pattern` regex validation field for the property. 
 
-**The `minimum` and `maximum` fields**
+**The minimum and maximum values**
 
 `System.ComponentModel.DataAnnotations.RangeAttribute`
 
