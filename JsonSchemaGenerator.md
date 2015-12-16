@@ -35,10 +35,11 @@ Sets the `minimum` and `maximum` validation fields of the property.
 
 ## Specially handled types
 
+**object** and **JObject:**
+
+Handled as any type (JSON type 'Object' and `AllowAdditionalProperties = true`).
+
 **Exception:**
 
 Only the properties "InnerException", "Message", "Source", "StackTrace" are generated. 
 
-**object** and **JObject:**
-
-Handled as any type (JSON type 'Object' and `AllowAdditionalProperties = true`).
