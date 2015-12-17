@@ -41,6 +41,20 @@ Sets the `pattern` regex validation field for the property.
 
 Sets the `minimum` and `maximum` validation fields of the property. 
 
+**The array minLength and maxLength values**
+
+- `System.ComponentModel.DataAnnotations.MinLengthAttribute`
+- `System.ComponentModel.DataAnnotations.MaxLengthAttribute`
+
+The property must be a number. 
+
+**The array minItems and maxItems values**
+
+- `System.ComponentModel.DataAnnotations.MinLengthAttribute`
+- `System.ComponentModel.DataAnnotations.MaxLengthAttribute`
+
+The property must be an array. 
+
 ## Specially handled types
 
 **object** and **JObject:**
