@@ -9,9 +9,17 @@ TODO
 
 One of the attributes define the name of the property (`JsonPropertyAttribute` wins). 
 
+**The property title**
+
+- `System.ComponentModel.DataAnnotations.DisplayAttribute` (`Name` property)
+
+The `Name` of the `DisplayAttribute` attribute is used as property `title`. 
+
 **The property description**
 
 - `System.ComponentModel.DescriptionAttribute`
+- `System.ComponentModel.DataAnnotations.DisplayAttribute` (`Description` property)
+- C# XML Documentation
 
 Sets the `description` field of the property. Wins over an existing XML documentation for the property. 
 
