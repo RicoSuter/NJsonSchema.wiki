@@ -35,18 +35,18 @@ Adds the property to the list of required properties.
 
 Sets the `pattern` regex validation field for the property. 
 
-**The minimum and maximum values**
+**The number minimum and maximum values**
 
 - `System.ComponentModel.DataAnnotations.RangeAttribute`
 
 Sets the `minimum` and `maximum` validation fields of the property. 
 
-**The array minLength and maxLength values**
+**The string minLength and maxLength values**
 
 - `System.ComponentModel.DataAnnotations.MinLengthAttribute`
 - `System.ComponentModel.DataAnnotations.MaxLengthAttribute`
 
-The property must be a number. 
+The property must be a string. 
 
 **The array minItems and maxItems values**
 
