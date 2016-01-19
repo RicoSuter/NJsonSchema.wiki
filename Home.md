@@ -1,3 +1,4 @@
 Welcome to the NJsonSchema wiki!
 
-[[JsonSchemaGenerator]]
+* [[JsonSchema4]]
+* [[JsonSchemaGenerator]]
