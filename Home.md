@@ -1,4 +1,4 @@
-Welcome to the NJsonSchema wiki!
+Classes: 
 
 * [[JsonSchema4]]
 * [[JsonSchemaGenerator]]
