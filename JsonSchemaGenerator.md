@@ -72,11 +72,11 @@ JSON Schema supports integer and string enumerations. In Json.NET, enums are ser
 
 ## Specially handled types
 
-**object** and **JObject:**
+**System.Object** and **Newtonsoft.Json.Linq.JObject**
 
 Handled as any type (JSON type 'Object' and `AllowAdditionalProperties = true`).
 
-**Exception:**
+**System.Exception**
 
 Only the properties "InnerException", "Message", "Source", "StackTrace" are generated. 
 
