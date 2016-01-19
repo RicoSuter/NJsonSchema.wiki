@@ -8,6 +8,8 @@ The `FromType()` is a shortcut to use the `JsonSchemaGenerator`:
 
     var schema = JsonSchema4.FromType<Person>();
 
+The [[JsonSchemaGeneratorSettings]] structure provides various generator settings.
+
 ## Supported attributes
 
 **The property name**
