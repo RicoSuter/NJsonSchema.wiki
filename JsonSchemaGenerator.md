@@ -1,4 +1,12 @@
-TODO
+The `JsonSchemaGenerator` creates a [[JsonSchema4]] from a given C# type via reflection: 
+
+    var settings = new JsonSchemaGeneratorSettings();
+    var generator = new JsonSchemaGenerator(settings);
+    var schema = generator.Generate<JsonSchema4>(typeof(Person), new SchemaResolver());
+
+The `FromType()` is a shortcut to use the `JsonSchemaGenerator`: 
+
+    var schema = JsonSchema4.FromType<Person>();
 
 ## Supported attributes
 
