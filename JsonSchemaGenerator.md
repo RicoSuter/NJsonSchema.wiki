@@ -55,6 +55,13 @@ The property must be a string.
 
 The property must be an array. 
 
+**Integer vs string enumerations**
+
+JSON Schema supports integer and string enumerations. In Json.NET, enums are serialized as integer by default. However you can mark a property with the `JsonConverterAttribute` so that it is serialized as string. NJsonSchema looks for these attributes and generates the enum JSON Schema respecting this attribute: 
+
+    [JsonConverter(StringEnumConverter)]
+    public Gender Gender { get; set; }
+
 ## Specially handled types
 
 **object** and **JObject:**
