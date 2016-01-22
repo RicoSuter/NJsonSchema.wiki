@@ -82,3 +82,6 @@ Handled as "any" type (JSON type 'Object' and `AllowAdditionalProperties = true`
 
 Only the properties "InnerException", "Message", "Source", "StackTrace" are generated. 
 
+**System.Type**
+
+Handled as "string" (default behavior of Json.NET). 
