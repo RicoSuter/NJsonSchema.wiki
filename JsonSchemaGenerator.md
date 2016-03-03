@@ -37,7 +37,11 @@ Sets the `description` field of the property. Wins over an existing XML document
 
 - `System.ComponentModel.DataAnnotations.RequiredAttribute`
 
-Adds the property to the list of required properties. 
+Adds the property to the list of required properties and defines the property as not nullable. 
+
+- `Newtonsoft.Json.JsonPropertyAttribute`
+
+Additionally the `NullValueHandling` property of the `JsonPropertyAttribute` defines whether the property is required (`AllowNull` or `Always`) or allows null (`AllowNull`). 
 
 **The property validation pattern/regex**
 
