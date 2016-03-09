@@ -76,6 +76,12 @@ JSON Schema supports integer and string enumerations. In Json.NET, enums are ser
     [JsonConverter(StringEnumConverter)]
     public Gender Gender { get; set; }
 
+**Read-only property**
+
+- `System.ComponentModel.ReadOnlyAttribute`
+
+Sets the `IsReadOnly` property on the [JsonSchema4] class and serializes to the `readonly` JSON Schema property (not serialized when `false`). 
+
 ## Specially handled types
 
 **System.Object** and **Newtonsoft.Json.Linq.JObject**
