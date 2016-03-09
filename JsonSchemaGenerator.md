@@ -95,3 +95,40 @@ Only the properties "InnerException", "Message", "Source", "StackTrace" are gene
 **System.Type**
 
 Handled as "string" (default behavior of Json.NET). 
+
+## Custom type and format for class
+
+Use the `JsonSchemaAttribute` to fully change the `type` and `format` attributes of the JSON Schema for a C# class: 
+
+    [JsonSchema(JsonObjectType.String, Format = "point")]
+    public class Point
+    {
+        public decimal X { get; set; }
+
+        public decimal Y { get; set; }
+    }
+
+    public class AnnotationClass
+    {
+        public Point Point { get; set; }
+    }
+
+(You should also [implement a custom class serializer](http://blog.maskalik.com/asp-net/json-net-implement-custom-serialization/) for the `Point` class to reflect the type and format)
+
+The JSON Schema: 
+
+    {
+      "typeName": "AnnotationClass",
+      "additionalProperties": false,
+      "type": "object",
+      "properties": {
+        "Point": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "format": "point"
+        }
+      },
+      "$schema": "http://json-schema.org/draft-04/schema#"
+    }
