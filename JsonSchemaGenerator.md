@@ -10,7 +10,7 @@ The `FromType()` is a shortcut to use the `JsonSchemaGenerator`:
 
 The [[JsonSchemaGeneratorSettings]] structure provides various generator settings.
 
-## Supported attributes
+## Supported C# attributes/annotations
 
 **The property name**
 
