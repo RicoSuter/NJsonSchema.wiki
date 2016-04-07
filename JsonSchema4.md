@@ -10,3 +10,7 @@ foreach (var error in errors)
 
 schema = JsonSchema4.FromJson(schemaData);
 ```
+
+## ExtensionData property
+
+Any property which is not specified in JSON Schema will be serialized and deserialized from the `ExtensionData` property on the `JsonSchema4` class. 
