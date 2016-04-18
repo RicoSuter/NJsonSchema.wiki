@@ -3,7 +3,9 @@ The `JsonSchema4` class can be used as follows:
 ```cs
 var schema = JsonSchema4.FromType<Person>();
 var schemaData = schema.ToJson();
-var errors = schema.Validate("{...}");
+
+var jsonData = "{...}";
+var errors = schema.Validate(jsonData);
 
 foreach (var error in errors)
     Console.WriteLine(error.Path + ": " + error.Kind);
