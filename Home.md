@@ -1,3 +1,5 @@
+## Classes
+
 Package: **NJsonSchema**
 
 * [[JsonSchema4]]
