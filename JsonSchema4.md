@@ -18,3 +18,7 @@ schema = JsonSchema4.FromJson(schemaData);
 ## ExtensionData property
 
 Any property which is not specified in JSON Schema will be serialized and deserialized from the `ExtensionData` property on the `JsonSchema4` class. 
+
+## Validate(string) vs Validate(JToken)
+
+You can either validate a JSON string or an already deserialized `JToken`. NJsonSchema cannot retrieve the initial date/time values from a `JToken` and thus may have problems when validating against string patterns. This is why you should prefer the `Validate(string)` method which handles date/time handling with the correct serializer settings. 
