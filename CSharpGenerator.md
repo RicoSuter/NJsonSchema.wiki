@@ -1,3 +1,5 @@
+Package: **NJsonSchema.CodeGeneration**
+
 The `CSharpGenerator` class generates C# DTO classes from a given JSON Schema: 
 
 ```cs
