@@ -6,7 +6,7 @@ var generator = new JsonSchemaGenerator(settings);
 var schema = generator.Generate<JsonSchema4>(typeof(Person), new SchemaResolver());
 ```
 
-The `FromType()` is a shortcut to use the `JsonSchemaGenerator`: 
+The `JsonSchema4.FromType()` method is a shortcut to use the `JsonSchemaGenerator`: 
 
 ```cs
 var schema = JsonSchema4.FromType<Person>();
