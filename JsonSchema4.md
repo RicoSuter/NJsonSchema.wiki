@@ -1,3 +1,5 @@
+Package: **NJsonSchema**
+
 The `JsonSchema4` class can be used as follows: 
 
 ```cs
