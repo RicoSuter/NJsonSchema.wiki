@@ -1,12 +1,16 @@
 The `JsonSchemaGenerator` creates a [[JsonSchema4]] from a given C# type via reflection: 
 
-    var settings = new JsonSchemaGeneratorSettings();
-    var generator = new JsonSchemaGenerator(settings);
-    var schema = generator.Generate<JsonSchema4>(typeof(Person), new SchemaResolver());
+```cs
+var settings = new JsonSchemaGeneratorSettings();
+var generator = new JsonSchemaGenerator(settings);
+var schema = generator.Generate<JsonSchema4>(typeof(Person), new SchemaResolver());
+```
 
 The `FromType()` is a shortcut to use the `JsonSchemaGenerator`: 
 
-    var schema = JsonSchema4.FromType<Person>();
+```cs
+var schema = JsonSchema4.FromType<Person>();
+```
 
 The [[JsonSchemaGeneratorSettings]] structure provides various generator settings.
 
@@ -73,8 +77,10 @@ The property must be an array.
 
 JSON Schema supports integer and string enumerations. In Json.NET, enums are serialized as integer by default. However you can mark a property with the `JsonConverterAttribute` so that it is serialized as string. NJsonSchema looks for these attributes and generates the enum JSON Schema respecting this attribute: 
 
-    [JsonConverter(typeof(StringEnumConverter))]
-    public Gender Gender { get; set; }
+```cs
+[JsonConverter(typeof(StringEnumConverter))]
+public Gender Gender { get; set; }
+```
 
 **Read-only property**
 
@@ -100,35 +106,39 @@ Handled as "string" (default behavior of Json.NET).
 
 Use the `JsonSchemaAttribute` to fully change the `type` and `format` attributes of the JSON Schema for a C# class: 
 
-    [JsonSchema(JsonObjectType.String, Format = "point")]
-    public class Point
-    {
-        public decimal X { get; set; }
+```cs
+[JsonSchema(JsonObjectType.String, Format = "point")]
+public class Point
+{
+    public decimal X { get; set; }
 
-        public decimal Y { get; set; }
-    }
+    public decimal Y { get; set; }
+}
 
-    public class AnnotationClass
-    {
-        public Point Point { get; set; }
-    }
+public class AnnotationClass
+{
+    public Point Point { get; set; }
+}
+```
 
 (You should also [implement a custom class serializer](http://blog.maskalik.com/asp-net/json-net-implement-custom-serialization/) for the `Point` class to reflect the type and format)
 
 The JSON Schema: 
 
-    {
-      "typeName": "AnnotationClass",
-      "additionalProperties": false,
-      "type": "object",
-      "properties": {
-        "Point": {
-          "type": [
-            "null",
-            "string"
-          ],
-          "format": "point"
-        }
-      },
-      "$schema": "http://json-schema.org/draft-04/schema#"
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#", 
+  "typeName": "AnnotationClass",
+  "additionalProperties": false,
+  "type": "object",
+  "properties": {
+    "Point": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "format": "point"
     }
+  }
+}
+```
