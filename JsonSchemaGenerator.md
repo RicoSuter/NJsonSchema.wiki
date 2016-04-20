@@ -142,3 +142,10 @@ The JSON Schema:
   }
 }
 ```
+
+## Ignored properties
+
+A property is ignored when either
+
+1. The property is marked with the `JsonIgnoreAttribute` property
+2. The class has an `DataContractAttribute` attribute and the property has no `DataMemberAttribute` and no `JsonPropertyAttribute`
