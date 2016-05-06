@@ -10,4 +10,4 @@ var code = generator.GenerateFile();
 
 ## Settings
 
-There are no settings for the TypeScript generator. 
+[TypeScriptGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs)
