@@ -10,8 +10,8 @@ var code = generator.GenerateFile();
 
 ## Settings
 
-- GenerateReadOnlyKeywords (default: true)
-- TypeStyle: Interface (default) | Class | KoObservableClass
-- DerivedTypeMappings: Not implemented yet.
+- **GenerateReadOnlyKeywords** (default: true)
+- **TypeStyle:** Interface (default) | Class | KoObservableClass
+- **DerivedTypeMappings:** Not implemented yet.
 
 [TypeScriptGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs)
