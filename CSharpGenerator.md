@@ -11,6 +11,11 @@ var code = generator.GenerateFile();
 
 ## Settings
 
-The settings can be provided via an instance of `CSharpGeneratorSettings`. 
+- **Namespace**
+- **RequiredPropertiesMustBeDefined** (default: true)
+- **DateTimeType** (default: DateTime)
+- **ArrayType** (default: ObservableCollection)
+- **DictionaryType** (default: Dictionary)
+- **ClassStyle:** Inpc (default) | Poco
 
 More information: [CSharpGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/CSharp/CSharpGeneratorSettings.cs)
