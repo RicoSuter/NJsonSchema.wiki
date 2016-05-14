@@ -11,11 +11,13 @@ var code = generator.GenerateFile();
 
 ## Settings
 
+Class: [CSharpGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/CSharp/CSharpGeneratorSettings.cs)
+
+Properties: 
+
 - **Namespace:** The namespace of the generated classes
 - **RequiredPropertiesMustBeDefined** (default: true)
 - **DateTimeType** (default: DateTime)
 - **ArrayType** (default: ObservableCollection)
 - **DictionaryType** (default: Dictionary)
 - **ClassStyle:** Inpc (default) | Poco
-
-More information: [CSharpGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/CSharp/CSharpGeneratorSettings.cs)
