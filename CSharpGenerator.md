@@ -11,7 +11,7 @@ var code = generator.GenerateFile();
 
 ## Settings
 
-- **Namespace**
+- **Namespace:** The namespace of the generated classes
 - **RequiredPropertiesMustBeDefined** (default: true)
 - **DateTimeType** (default: DateTime)
 - **ArrayType** (default: ObservableCollection)
