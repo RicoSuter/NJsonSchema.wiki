@@ -13,7 +13,7 @@ var code = generator.GenerateFile();
 - **GenerateReadOnlyKeywords** (default: true)
 - **TypeStyle:** Interface (default) | Class | KoObservableClass
 - **ClassMappings:** 
-- **AdditionalCode:** See chapter "Class mappings and additional code"
+- **AdditionalCode:** See chapter "Class mappings and additional code" below
 
 More information: [TypeScriptGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs)
 
