@@ -1,12 +1,12 @@
 ## Classes
 
-Package: **NJsonSchema**
+##### Package: **NJsonSchema**
 
 * [[JsonSchema4]]
 * [[JsonSchemaGenerator]]
     * [[JsonSchemaGeneratorSettings]]
 
-Package: **NJsonSchema.CodeGeneration**
+##### Package: **NJsonSchema.CodeGeneration**
 
 * [[CSharpGenerator]]
 * [[TypeScriptGenerator]]
