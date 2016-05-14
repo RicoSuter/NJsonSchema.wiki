@@ -10,8 +10,8 @@ var code = generator.GenerateFile();
 
 ## Settings
 
-- **GenerateReadOnlyKeywords** (default: true)
 - **TypeStyle:** Interface (default) | Class | KoObservableClass
+- **GenerateReadOnlyKeywords** (default: true)
 - **ClassMappings:** 
 - **AdditionalCode:** See chapter "Class mappings and additional code" below
 
