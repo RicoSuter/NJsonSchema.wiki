@@ -12,8 +12,8 @@ var code = generator.GenerateFile();
 
 - **TypeStyle:** Interface (default) | Class | KoObservableClass
 - **GenerateReadOnlyKeywords** (default: true)
-- **ClassMappings:** 
-- **AdditionalCode:** See chapter "Class mappings and additional code" below
+- **ClassMappings:** Defines class mappings to extend the generated TypeScript classes (same functionality as partial classes in C#)
+- **AdditionalCode:** Specifies additional code which is appended to the generated class (used in conjunction with `ClassMappings`)
 
 More information: [TypeScriptGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs)
 
