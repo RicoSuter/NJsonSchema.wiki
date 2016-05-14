@@ -17,7 +17,7 @@ var code = generator.GenerateFile();
 
 More information: [TypeScriptGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs)
 
-## Class mappings and additional code (experimenal)
+## Class mappings and additional code
 
 Generated TypeScript classes can be extended with class mappings (same functionality as partial classes in C#). A class mapping generates a module import and all instantiations of the class are replaced with the target class. A configuration may look like this: 
 
