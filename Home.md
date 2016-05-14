@@ -4,6 +4,7 @@ Package: **NJsonSchema**
 
 * [[JsonSchema4]]
 * [[JsonSchemaGenerator]]
+    * [[JsonSchemaGeneratorSettings]]
 
 Package: **NJsonSchema.CodeGeneration**
 
