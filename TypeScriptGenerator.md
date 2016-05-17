@@ -19,9 +19,9 @@ Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/
 
 ## Extended classes and extension code
 
-Generated TypeScript classes can be extended with additional code (same functionality as partial classes in C#) via inheritance. To do so, specify all extended classes with the `ExtendedClasses` configuration. All these classes are generated with a `Base` postfix. Now the extended classes can be implemented in an additional file which must be appended to the generated code using the `ExtendedCode` configuration. 
+Generated TypeScript classes can be extended with additional code via inheritance (same functionality as partial classes in C#). To do so, specify all classes to extend in the `ExtendedClasses` configuration. All these classes are generated with a `Base` postfix. Now the extended classes can be implemented in an additional file which will be appended to the generated code. This file or code can be specified using the `ExtendedCode` configuration. 
 
-The sample extended classes: Person, Car
+The sample extended classes: `Person,Car`
 
 The sample `ExtendedCode` for the extended classes: 
 
@@ -37,4 +37,4 @@ The sample `ExtendedCode` for the extended classes:
 			
 	}
 	
-The `generated` import is automatically removed before the code is appended and all extended classes are automatically exported. 
+The `generated` import is automatically removed before the code is appended and all extended classes are automatically extended with the `export` keyword. 
