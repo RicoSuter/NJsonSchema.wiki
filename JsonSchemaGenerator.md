@@ -1,3 +1,5 @@
+Package: **NJsonSchema**
+
 The `JsonSchemaGenerator` creates a [[JsonSchema4]] from a given C# type via reflection: 
 
 ```cs
