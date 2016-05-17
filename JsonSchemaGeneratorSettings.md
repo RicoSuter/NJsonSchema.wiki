@@ -1,4 +1,4 @@
 * **DefaultEnumHandling:** The default enum handling (default: Integer).
 * **FlattenInheritanceHierarchy:** Value indicating whether to flatten the inheritance hierarchy instead of using `allOf` to describe inheritance (default: false).
 
-More information: [JsonSchemaGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/JsonSchemaGeneratorSettings.cs)
+More information: [JsonSchemaGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Generation/JsonSchemaGeneratorSettings.cs)
