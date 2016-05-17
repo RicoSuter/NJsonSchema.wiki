@@ -17,33 +17,24 @@ Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/
 - **ClassMappings:** Defines class mappings to extend the generated TypeScript classes (same functionality as partial classes in C#)
 - **AdditionalCode:** Specifies additional code which is appended to the generated class (used in conjunction with `ClassMappings`)
 
-## Class mappings and additional code
+## Extended classes and extension code
 
-Generated TypeScript classes can be extended with class mappings (same functionality as partial classes in C#). A class mapping generates a module import and all instantiations of the class are replaced with the target class. A configuration may look like this: 
+Generated TypeScript classes can be extended with additional code (same functionality as partial classes in C#) via inheritance. To do so, specify all extended classes with the `ExtendedClasses` configuration. All these classes are generated with a `Base` postfix. Now the extended classes can be implemented in an additional file which must be appended to the generated code using the `ExtendedCode` configuration. 
 
-	[
-		{
-			"Class": "Person",
-			"TargetClass": "MyPerson"
-		},
-		{
-			"Class": "Car",
-			"TargetClass": "MyCar"
-		}
-	]
-	
-Now both the classes can be implemented in an additional file which must be appended to the generated code using the `AdditionalCode` configuration: 
+The sample extended classes: Person, Car
+
+The sample `ExtendedCode` for the extended classes: 
 
 	import generated = require("myclasses");
 
-	export class MyPerson extends generated.Person {
+	class Person extends generated.PersonBase {
 		get name() {
 			return this.firstName + " " + this.lastName;
 		}
 	}
 	
-	export class MyCar extends generated.Car {
+	class Car extends generated.CarBase {
 			
 	}
 	
-The `generated` import is automatically removed before the code is appended. 
+The `generated` import is automatically removed before the code is appended and all extended classes are automatically exported. 
