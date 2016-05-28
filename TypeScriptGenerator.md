@@ -14,6 +14,7 @@ Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/
 
 - **TypeStyle:** Interface (default) | Class | KoObservableClass
 - **GenerateReadOnlyKeywords** (default: true)
+- **ClassTypes** (list of class/type names): The type names which always generate plain TypeScript classes (i.e. force a TypeStyle of `Class`)
 - **ExtendedClasses:** Defines classes which are extendend in the generated TypeScript classes (same functionality as partial classes in C#)
 - **ExtensionCode:** Specifies additional code which is appended (used in conjunction with `ExtendedClasses`)
 
