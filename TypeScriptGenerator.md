@@ -16,7 +16,7 @@ Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/
 - **GenerateReadOnlyKeywords** (default: true)
 - **ClassTypes** (list of class/type names): The type names which always generate plain TypeScript classes (i.e. force a TypeStyle of `Class`)
 - **ExtendedClasses:** Defines classes which are extendend in the generated TypeScript classes (same functionality as partial classes in C#)
-- **ExtensionCode:** Specifies additional code which is appended (used in conjunction with `ExtendedClasses`)
+- **ExtensionCode:** Specifies additional code which is appended (used in conjunction with `ExtendedClasses`). Can be the TypeScript code or a file path to a TypeScript file, when used as parameter in the NSwag command line
 
 ## Extended classes and extension code
 
