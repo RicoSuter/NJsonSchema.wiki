@@ -43,4 +43,4 @@ The sample `ExtensionCode` for the extended classes:
 	
 The `generated` import is automatically removed before the code is appended and all extended classes are automatically extended with the `export` keyword. 
 
-**Important:** Only classes which are defined in `ExtendedClasses` are inserted into the generated code (after each base class). Code which does not represent a class gets appended at the end of the file. Imports (except the `generated` import which is removed) are inserted at the beginning of the generated code. 
+**Important:** Classes which are defined as `ExtendedClasses` are inserted after their generated base class. The rest of the code gets appended at the end of the file. Imports (except the `generated` import which is removed) are inserted at the beginning of the generated code. 
