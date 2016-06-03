@@ -40,7 +40,5 @@ The sample `ExtensionCode` for the extended classes:
 	class Car extends generated.CarBase {
 			
 	}
-	
-The `generated` import is automatically removed before the code is appended and all extended classes are automatically extended with the `export` keyword. 
 
-**Important:** Classes which are defined as `ExtendedClasses` are inserted after their generated base class. The rest of the code gets appended at the end of the file. Imports (except the `generated` import which is removed) are inserted at the beginning of the generated code. 
+**Important:** Classes which are defined as `ExtendedClasses` are inserted after their generated base class and the class is automatically decorated with the `export` keyword. The rest of the code gets appended at the end of the file. Imports (except the `generated` import which is removed) are inserted at the beginning of the generated code. 
