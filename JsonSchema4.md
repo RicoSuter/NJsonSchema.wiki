@@ -23,9 +23,9 @@ Any property which is not specified in JSON Schema will be serialized and deseri
 
 You can either validate a JSON string or an already deserialized `JToken`. NJsonSchema cannot retrieve the initial date/time values from a `JToken` and thus may have problems when validating against string patterns. This is why you should prefer the `Validate(string)` method which handles date/time handling with the correct serializer settings. 
 
-## Inheritance and `AllOf` handling
+## Inheritance and `allOf` handling
 
-Type inheritance (required for C# and TypeScript generated) is described via the AllOf` property with the following rule: 
+Type inheritance (required for C# and TypeScript generated) is described via the `allOf` field with the following rules: 
 
-- Schemas in `AllOf` with a type of `Object` are treated as inherited schemas (exposed via the `InheritedSchemas` property)
-- Schemas in `AllOf` with no type (i.e. type `None`) are merged into the schema (properties are combined, exposed via the `AllProperties` property)
+- Schemas in `allOf` with a type of `Object` are treated as inherited schemas (exposed via the `InheritedSchemas` property)
+- Schemas in `allOf` with no type (i.e. type `None`) are merged into the parent schema (i.e. properties are combined and exposed via the `AllProperties` property)
