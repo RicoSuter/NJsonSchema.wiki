@@ -41,4 +41,4 @@ The sample `ExtensionCode` for the extended classes:
 			
 	}
 
-**Important:** Classes which are defined as `ExtendedClasses` are inserted after their generated base class and the class is automatically decorated with the `export` keyword. The rest of the code gets appended at the end of the file. Imports (except the `generated` import which is removed) are inserted at the beginning of the generated code. 
+**Important:** Classes which are defined as `ExtendedClasses` are inserted after their generated base class and the class is automatically decorated with the `export` keyword. The rest of the code gets appended at the end of the file. Imports (except the `generated` import which is removed) and references (i.e. `/// <reference path="..." />`) are inserted at the beginning of the generated code. 
