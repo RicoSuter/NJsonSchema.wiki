@@ -1,5 +1,9 @@
 ## Classes
 
+Topics: 
+
+- [[Inheritance]]
+
 Package: **NJsonSchema**
 
 * [[JsonSchema4]]
