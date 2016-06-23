@@ -1,8 +1,8 @@
-## Classes
-
 Topics: 
 
 - [[Inheritance]]
+
+## Classes
 
 Package: **NJsonSchema**
 
