@@ -94,6 +94,107 @@ And the generated JSON Schema for the `Container` looks like:
 }
 ```
 
-From this JSON Schema you can now generate C# or TypeScript code which correctly processes the discriminator field (using the same converter in the generated C# class and a special `fromJS` method in TypeScript: 
+From this JSON Schema you can now generate C# or TypeScript code which correctly processes the discriminator field. 
 
+For TypeScript you need to use the `TypeStyle` `Class` or `KnockoutClass` so that the deserialization logic is generated: 
+
+```typescript
+export class Container { 
+    animal: Animal;
+
+    constructor(data?: any) {
+        if (data !== undefined) {
+            this.animal = data["Animal"] ? Animal.fromJS(data["Animal"]) : null;
+        }
+    }
+
+    static fromJS(data: any): Container {
+        return new Container(data);
+    }
+
+    toJS(data?: any) {
+        data = data === undefined ? {} : data;
+        data["Animal"] = this.animal ? this.animal.toJS() : null;
+        return data; 
+    }
+
+    toJSON() {
+        return JSON.stringify(this.toJS());
+    }
+
+    clone() {
+        var json = this.toJSON();
+        return new Container(JSON.parse(json));
+    }
+}
+
+export class Animal { 
+    foo: string; 
+    private discriminator: string;
+
+    constructor(data?: any) {
+        if (data !== undefined) {
+            this.foo = data["Foo"] !== undefined ? data["Foo"] : null;
+            this.discriminator = data["discriminator"] !== undefined ? data["discriminator"] : null;
+        }
+    }
+
+    static fromJS(data: any): Animal {
+        if (/^[$A-Z_][0-9A-Z_$]*$/i.test(data["discriminator"]))
+            return <any>eval("new " + data["discriminator"] + "(data)");
+        else
+            throw new Error("Invalid discriminator '" + data["discriminator"] + "'.");
+    }
+
+    toJS(data?: any) {
+        data = data === undefined ? {} : data;
+        data["Foo"] = this.foo !== undefined ? this.foo : null;
+        data["discriminator"] = this.discriminator !== undefined ? this.discriminator : null;
+        return data; 
+    }
+
+    toJSON() {
+        return JSON.stringify(this.toJS());
+    }
+
+    clone() {
+        var json = this.toJSON();
+        return new Animal(JSON.parse(json));
+    }
+}
+
+export class Dog extends Animal { 
+    bar: string;
+
+    constructor(data?: any) {
+        super(data);
+        if (data !== undefined) {
+            this.bar = data["Bar"] !== undefined ? data["Bar"] : null;
+        }
+    }
+
+    static fromJS(data: any): Dog {
+        if (/^[$A-Z_][0-9A-Z_$]*$/i.test(data["discriminator"]))
+            return <any>eval("new " + data["discriminator"] + "(data)");
+        else
+            throw new Error("Invalid discriminator '" + data["discriminator"] + "'.");
+    }
+
+    toJS(data?: any) {
+        data = data === undefined ? {} : data;
+        data["Bar"] = this.bar !== undefined ? this.bar : null;
+        super.toJS(data);
+        return data; 
+    }
+
+    toJSON() {
+        return JSON.stringify(this.toJS());
+    }
+
+    clone() {
+        var json = this.toJSON();
+        return new Dog(JSON.parse(json));
+    }
+}
+```
 TODO
