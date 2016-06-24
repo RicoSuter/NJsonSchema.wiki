@@ -126,6 +126,7 @@ export class Animal {
     private discriminator: string;
 
     constructor(data?: any) {
+        this.discriminator = "Animal";
         if (data !== undefined) {
             this.foo = data["Foo"] !== undefined ? data["Foo"] : null;
             this.discriminator = data["discriminator"] !== undefined ? data["discriminator"] : null;
@@ -147,6 +148,7 @@ export class Dog extends Animal {
 
     constructor(data?: any) {
         super(data);
+        this.discriminator = "Dog";
         if (data !== undefined) {
             this.bar = data["Bar"] !== undefined ? data["Bar"] : null;
         }
