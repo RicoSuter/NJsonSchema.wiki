@@ -118,20 +118,7 @@ export class Container {
         return new Container(data);
     }
 
-    toJS(data?: any) {
-        data = data === undefined ? {} : data;
-        data["Animal"] = this.animal ? this.animal.toJS() : null;
-        return data; 
-    }
-
-    toJSON() {
-        return JSON.stringify(this.toJS());
-    }
-
-    clone() {
-        var json = this.toJSON();
-        return new Container(JSON.parse(json));
-    }
+    ...
 }
 
 export class Animal { 
@@ -152,21 +139,7 @@ export class Animal {
             throw new Error("Invalid discriminator '" + data["discriminator"] + "'.");
     }
 
-    toJS(data?: any) {
-        data = data === undefined ? {} : data;
-        data["Foo"] = this.foo !== undefined ? this.foo : null;
-        data["discriminator"] = this.discriminator !== undefined ? this.discriminator : null;
-        return data; 
-    }
-
-    toJSON() {
-        return JSON.stringify(this.toJS());
-    }
-
-    clone() {
-        var json = this.toJSON();
-        return new Animal(JSON.parse(json));
-    }
+    ...
 }
 
 export class Dog extends Animal { 
@@ -186,21 +159,7 @@ export class Dog extends Animal {
             throw new Error("Invalid discriminator '" + data["discriminator"] + "'.");
     }
 
-    toJS(data?: any) {
-        data = data === undefined ? {} : data;
-        data["Bar"] = this.bar !== undefined ? this.bar : null;
-        super.toJS(data);
-        return data; 
-    }
-
-    toJSON() {
-        return JSON.stringify(this.toJS());
-    }
-
-    clone() {
-        var json = this.toJSON();
-        return new Dog(JSON.parse(json));
-    }
+    ...
 }
 ```
 
