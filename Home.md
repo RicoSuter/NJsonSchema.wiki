@@ -1,6 +1,7 @@
 ## Topics 
 
 - [[Inheritance]]
+- [[Enums]]
 
 ## Classes
 
