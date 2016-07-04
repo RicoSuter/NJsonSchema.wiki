@@ -2,6 +2,7 @@
 
 - [[Inheritance]]
 - [[Enums]]
+- [[XML Documentation]]
 
 ## Classes
 
