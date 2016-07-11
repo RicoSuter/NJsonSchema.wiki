@@ -134,10 +134,9 @@ export class Animal {
     }
 
     static fromJS(data: any): Animal {
-        if (/^[$A-Z_][0-9A-Z_$]*$/i.test(data["discriminator"]))
-            return <any>eval("new " + data["discriminator"] + "(data)");
-        else
-            throw new Error("Invalid discriminator '" + data["discriminator"] + "'.");
+        if (data["discriminator"] === "Dog")
+            return new Dog(data);
+        return new Animal(data);
     }
 
     ...
