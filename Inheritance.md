@@ -4,7 +4,7 @@ NJsonSchema supports inheritance for JSON Schema and C#/TypeScript code generati
 
 In your source C# base classes where the schema is generated from and which are used for serialization, you need to add the [JsonInheritanceConverter](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Converters/JsonInheritanceConverter.cs) (from the NJsonSchema package or implemented in your own code) and `KnownTypeAttribute`s: 
 
-```
+```CSharp
 public class Container
 {
     public Animal Animal { get; set; }
