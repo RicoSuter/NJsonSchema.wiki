@@ -3,7 +3,7 @@
 - [[Inheritance]]
 - [[Enums]]
 - [[XML Documentation]]
-- [[Custom Schema Fields]]
+- [[Custom Schema Properties]]
 
 ## Classes
 
