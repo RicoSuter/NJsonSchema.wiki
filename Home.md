@@ -1,4 +1,4 @@
-## Topics 
+## JSON Schema generator
 
 - [[XML Documentation]]
 - [[Custom Schema Properties]]
