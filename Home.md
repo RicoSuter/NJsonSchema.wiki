@@ -1,9 +1,9 @@
 ## JSON Schema generator
 
 - [[XML Documentation]]
+- [[Enums]]
+- [[Inheritance]]
 - [[Custom Schema Properties]]
-- [[Enums]] (schema and code generation)
-- [[Inheritance]] (schema and code generation)
 
 ## Classes
 
