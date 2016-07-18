@@ -1,9 +1,9 @@
 ## Topics 
 
-- [[Inheritance]]
-- [[Enums]]
 - [[XML Documentation]]
 - [[Custom Schema Properties]]
+- [[Enums]] (Code generation)
+- [[Inheritance]] (Code generation)
 
 ## Classes
 
