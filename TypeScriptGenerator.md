@@ -10,7 +10,7 @@ var code = generator.GenerateFile();
 
 ## Settings
 
-Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs)
+Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs) inherits from [[CodeGeneratorSettingsBase]]
 
 - **TypeStyle:** 
     - `Interface` (default): Generates interfaces
