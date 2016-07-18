@@ -2,8 +2,8 @@
 
 - [[XML Documentation]]
 - [[Custom Schema Properties]]
-- [[Enums]] (Code generation)
-- [[Inheritance]] (Code generation)
+- [[Enums]] (schema and code generation)
+- [[Inheritance]] (schema and code generation)
 
 ## Classes
 
