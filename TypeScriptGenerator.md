@@ -13,8 +13,8 @@ var code = generator.GenerateFile();
 Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs) inherits from [[CodeGeneratorSettingsBase]]
 
 - **TypeStyle:** 
-    - `Interface` (default): Generates interfaces
-    - `Class`: Generates classes (lower camel cased fields, correct date handling, default values, extendable)
+    - `Interface`: Generates interfaces
+    - `Class` (default): Generates classes (lower camel cased fields, correct date handling, default values, extendable)
     - `KoObservableClass`: Generates classes with KnockoutJS observable fields (same advantages as with the `Class` type style)
 - **GenerateReadOnlyKeywords** (default: true)
 - **ClassTypes** (list of class/type names): The type names which always generate plain TypeScript classes (i.e. force a TypeStyle of `Class`)
