@@ -4,6 +4,7 @@
 - [[Enums]]
 - [[Inheritance]]
 - [[Custom Schema Properties]]
+- [[Type Mappers]]
 
 ## Classes
 
