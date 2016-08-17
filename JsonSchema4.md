@@ -25,7 +25,7 @@ You can either validate a JSON string or an already deserialized `JToken`. NJson
 
 ## Inheritance and `allOf` handling
 
-Type inheritance (required for C# and TypeScript generated) is described via the `allOf` field with the following rules: 
+Type inheritance (required for C# and TypeScript generator) is described via the `allOf` field with the following rules: 
 
 - Schemas in `allOf` with a type of `Object` are treated as inherited schemas (exposed via the `InheritedSchemas` property)
 - Schemas in `allOf` with no type (i.e. type `None`) are merged into the parent schema (i.e. properties are combined and exposed via the `AllProperties` property)
