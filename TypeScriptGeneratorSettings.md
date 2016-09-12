@@ -1,6 +1,5 @@
-## Settings
-
 - **Package:** NJsonSchema.CodeGeneration
+- **Settings for:** TypeScriptGenerator
 - **Class:** [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs) 
 
 Iherits from [[CodeGeneratorSettingsBase]]
