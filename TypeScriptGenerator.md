@@ -1,4 +1,5 @@
-Package: **NJsonSchema.CodeGeneration**
+- **Package:** NJsonSchema.CodeGeneration
+- **Settings:** [[TypeScriptGeneratorSettings]]
 
 The `CSharpGenerator` class generates TypeScript interfaces from a given JSON Schema: 
 
@@ -7,19 +8,6 @@ var schema = JsonSchema4.FromType<Person>();
 var generator = new TypeScriptGenerator(schema);
 var code = generator.GenerateFile();
 ```
-
-## Settings
-
-Class: [TypeScriptGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/TypeScript/TypeScriptGeneratorSettings.cs) inherits from [[CodeGeneratorSettingsBase]]
-
-- **TypeStyle:** 
-    - `Interface`: Generates interfaces
-    - `Class` (default): Generates classes (lower camel cased fields, correct date handling, default values, extendable)
-    - `KoObservableClass`: Generates classes with KnockoutJS observable fields (same advantages as with the `Class` type style)
-- **GenerateReadOnlyKeywords** (default: true)
-- **ClassTypes** (list of class/type names): The type names which always generate plain TypeScript classes (i.e. force a TypeStyle of `Class`)
-- **ExtendedClasses:** Defines classes which are extendend in the generated TypeScript classes (same functionality as partial classes in C#)
-- **ExtensionCode:** Specifies additional code which is appended (used in conjunction with `ExtendedClasses`). Can be the TypeScript code or a file path to a TypeScript file, when used as parameter in [the NSwag command line](https://github.com/NSwag/NSwag/wiki/CommandLine)
 
 ## Extended classes and extension code
 
