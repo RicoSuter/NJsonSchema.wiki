@@ -1,4 +1,4 @@
-- Package: **NJsonSchema**
+- **Package:** NJsonSchema
 - **Class:** [JsonSchemaGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Generation/JsonSchemaGeneratorSettings.cs)
 
 **Properties:** 
