@@ -17,4 +17,6 @@ Package: **NJsonSchema**
 Package: **NJsonSchema.CodeGeneration**
 
 * [[CSharpGenerator]]
+    * [[CSharpGeneratorSettings]]
 * [[TypeScriptGenerator]]
+    * [[TypeScriptGeneratorSettings]]
