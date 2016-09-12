@@ -1,5 +1,7 @@
 Package: **NJsonSchema**
 
+Properties: 
+
 * **DefaultEnumHandling:** The default enum handling (default: Integer).
 * **DefaultPropertyNameHandling:** The default property name handling: 
     * **Default:** Generates property name using reflection (respecting the `JsonPropertyAttribute` and `DataMemberAttribute`). 
