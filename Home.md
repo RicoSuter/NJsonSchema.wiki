@@ -20,3 +20,4 @@ Package: **NJsonSchema.CodeGeneration**
     * [[CSharpGeneratorSettings]]
 * [[TypeScriptGenerator]]
     * [[TypeScriptGeneratorSettings]]
+* ([[CodeGeneratorSettingsBase]])
