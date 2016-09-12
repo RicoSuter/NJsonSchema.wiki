@@ -2,6 +2,8 @@
 - **Settings for:** [[JsonSchemaGenerator]]
 - **Class:** [JsonSchemaGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Generation/JsonSchemaGeneratorSettings.cs)
 
+Settings for the [[JsonSchemaGenerator]]. 
+
 **Properties:** 
 
 * **DefaultEnumHandling:** The default enum handling (default: Integer).
