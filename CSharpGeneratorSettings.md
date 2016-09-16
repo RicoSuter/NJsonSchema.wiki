@@ -1,4 +1,5 @@
 - **Package:** NJsonSchema.CodeGeneration
+- **Settings for:** [[CSharpGenerator]]
 - **Class:** [CSharpGeneratorSettings](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/CSharp/CSharpGeneratorSettings.cs) 
 
 Inherits from [[CodeGeneratorSettingsBase]]
