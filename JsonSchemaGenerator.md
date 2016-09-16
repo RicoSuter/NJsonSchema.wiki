@@ -1,4 +1,5 @@
-Package: **NJsonSchema**
+- **Package:** NJsonSchema
+- **Settings:** [[JsonSchemaGeneratorSettings]]
 
 The `JsonSchemaGenerator` creates a [[JsonSchema4]] from a given C# type via reflection: 
 
@@ -13,8 +14,6 @@ The `JsonSchema4.FromType()` method is a shortcut to use the `JsonSchemaGenerato
 ```cs
 var schema = JsonSchema4.FromType<Person>();
 ```
-
-The [[JsonSchemaGeneratorSettings]] structure provides various generator settings.
 
 ## Supported C# attributes/annotations
 
