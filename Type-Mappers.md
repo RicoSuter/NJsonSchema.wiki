@@ -1,6 +1,6 @@
 Type mappers allow you to generate a custom JSON Schema for a given .NET type. 
 
-# Primitive type mapper
+## Primitive type mapper
 
 **Example:** Set the JSON Schema type to `string` for the .NET type `NodaTime`: 
 
@@ -13,7 +13,7 @@ var schema = JsonSchema4.FromType<Person>(new JsonSchemaGeneratorSettings
 	}
 });
 ```
-# Object type mapper
+## Object type mapper
 
 **Example:** Generate a custom object JSON Schema for the .NET type `MyType`: 
 
