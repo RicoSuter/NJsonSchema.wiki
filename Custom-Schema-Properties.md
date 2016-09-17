@@ -2,7 +2,7 @@ You can add custom properties to the JSON Schema with the [`JsonSchemaExtensionD
 
 The attribute can be used on properties and classes: 
 
-```
+```csharp
 [JsonSchemaExtensionData("x-ui-color", "blue")]
 public class Person
 {
