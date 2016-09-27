@@ -1,6 +1,3 @@
-- **Package:** NJsonSchema
-- **Usage:** Attribute is processed by the [[JsonSchemaGenerator]]
-
 Type mappers allow you to generate a custom JSON Schema for a given .NET type. 
 
 ## Primitive type mapper
