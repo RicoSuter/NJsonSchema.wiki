@@ -4,7 +4,7 @@
 - [[Enums]]
 - [[Inheritance]]
 - [[Custom Schema Properties]]
-- [[Type Mappers]]
+- [[Type Mappers]]: Type mappers allow you to generate a custom JSON Schema for a given .NET type. 
 
 ## Classes
 
