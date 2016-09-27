@@ -1,3 +1,5 @@
+- **Package:** NJsonSchema.Annotations
+
 You can add custom properties to the JSON Schema with the [`JsonSchemaExtensionDataAttribute`](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Annotations/JsonSchemaExtensionDataAttribute.cs) attribute. Keep in mind that JSON Schema only allows `x-`-prefixed property names. 
 
 The attribute can be used on properties and classes: 
