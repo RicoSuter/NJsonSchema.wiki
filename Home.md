@@ -3,7 +3,7 @@
 - [[XML Documentation]]
 - [[Enums]]
 - [[Inheritance]]
-- [[Custom Schema Properties]]
+- [[Custom Schema Properties]]: Add custom properties to the generated JSON objects (e.g. "x-documentation-link").
 - [[Type Mappers]]: Type mappers allow you to generate a custom JSON Schema for a given .NET type. 
 
 ## Classes
