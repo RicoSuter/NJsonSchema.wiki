@@ -1,3 +1,5 @@
+- **Package:** NJsonSchema
+
 Type mappers allow you to generate a custom JSON Schema for a given .NET type. 
 
 ## Primitive type mapper
