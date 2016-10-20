@@ -1,0 +1,1 @@
+You can provide an implementation of ITypeNameGenerator via the [[CodeGeneratorSettingsBase]].TypeNameGenerator setting. 
