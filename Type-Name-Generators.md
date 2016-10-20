@@ -1,1 +1,1 @@
-You can provide an implementation of ITypeNameGenerator via the **[[CodeGeneratorSettingsBase]].TypeNameGenerator** setting. 
+You can provide an implementation of [ITypeNameGenerator](https://github.com/NJsonSchema/NJsonSchema/src/NJsonSchema/ITypeNameGenerator.cs) via the **[[CodeGeneratorSettingsBase]].TypeNameGenerator** setting. 
