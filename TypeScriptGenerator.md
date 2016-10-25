@@ -17,7 +17,8 @@ The sample extended classes `ExtendedClasses`: `Person,Car`
 
 The sample `ExtensionCode` for the extended classes: 
 
-	import generated = require("myclasses");
+	import generated = require("serviceClient");
+	// import generated from './serviceClient';
 
 	class Person extends generated.PersonBase {
 		get name() {
