@@ -19,6 +19,7 @@ The sample `ExtensionCode` for the extended classes:
 
 	import generated = require("serviceClient");
 	// import generated from './serviceClient'; // also allowed
+	// import * as generated from './serviceClient'; // also allowed
 
 	class Person extends generated.PersonBase {
 		get name() {
