@@ -8,7 +8,8 @@
 
 ## Code generators
 
-- [[Type Name Generators]]: Customize the way how class or interface names are generated. 
+- [[Schema Name Generators]]: Customize the names of schema 'definitions' keys.
+- [[Type Name Generators]]: Customize the way how C#/TypeScript class or interface names are generated. 
 
 ## Classes
 
