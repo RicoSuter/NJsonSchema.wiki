@@ -16,6 +16,7 @@
 Package: **NJsonSchema**
 
 * [[JsonSchema4]]
+* [[JsonSchemaValidator]]: If you need more control over the validation process
 * [[JsonSchemaGenerator]]
     * [[JsonSchemaGeneratorSettings]]
 
