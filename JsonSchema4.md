@@ -3,7 +3,7 @@ Package: **NJsonSchema**
 The `JsonSchema4` class can be used as follows: 
 
 ```cs
-var schema = JsonSchema4.FromType<Person>();
+var schema = await JsonSchema4.FromTypeAsync<Person>();
 var schemaData = schema.ToJson();
 
 var jsonData = "{...}";
@@ -12,7 +12,7 @@ var errors = schema.Validate(jsonData);
 foreach (var error in errors)
     Console.WriteLine(error.Path + ": " + error.Kind);
 
-schema = JsonSchema4.FromJson(schemaData);
+schema = await JsonSchema4.FromJsonAsync(schemaData);
 ```
 
 ## ExtensionData property
