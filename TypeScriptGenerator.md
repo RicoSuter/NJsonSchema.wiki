@@ -11,7 +11,7 @@ var code = generator.GenerateFile();
 
 ## Extended classes and extension code
 
-Generated TypeScript classes can be extended with additional code via inheritance (same functionality as partial classes in C#). To do so, specify all classes to extend in the `ExtendedClasses` setting. All these classes are generated with a `Base` postfix. Now the extended classes can be implemented in an additional file which will be appended to the generated code. This file or code can be specified using the `ExtendedCode` setting. 
+Generated TypeScript classes can be extended with additional code (same functionality as partial classes in C#). To do so, specify all classes to extend in the `ExtendedClasses` setting. Now the extended classes can be implemented in an additional file which will be parsed and the copied into the generated code. This file or code can be specified using the `ExtendedCode` setting. 
 
 The sample extended classes `ExtendedClasses`: `Person,Car`
 
@@ -21,17 +21,17 @@ The sample `ExtensionCode` for the extended classes:
 	// import generated from './serviceClient'; // also allowed
 	// import * as generated from './serviceClient'; // also allowed
 
-	class Person extends generated.PersonBase {
+	class Person extends generated.Person {
 		get name() {
 			return this.firstName + " " + this.lastName;
 		}
 	}
 	
-	class Car extends generated.CarBase {
+	class Car extends generated.Car {
 			
 	}
 
-**Important:** Classes which are defined as `ExtendedClasses` are inserted after their generated base class and the class is automatically decorated with the `export` keyword. The rest of the code gets appended at the end of the file. Imports (except the `generated` import which is removed) and references (i.e. `/// <reference path="..." />`) are inserted at the beginning of the generated code. 
+**Important:** Classes which are defined as `ExtendedClasses` are parsed and the class body is copied into the generated class. The class signature (i.e. `class Person extends generated.Person`) is ignored, only the body is copied. The rest of the code gets appended at the end of the file. Imports (except the `generated` import and imports which end with `// ignore`) and references (i.e. `/// <reference path="..." />`) are inserted at the beginning of the generated code. 
 
 An import can be filtered out in the generated code with the `// ignore` comment: 
 
