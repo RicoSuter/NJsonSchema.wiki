@@ -74,6 +74,12 @@ The property must be a string.
 
 The property must be an array. 
 
+**Define default values**
+
+The default value of a propery can be defined using the `DefaultValueAttribute`. This sets the `default` property of the JSON Schema and is then used in the generated DTOs while initializing the objects. 
+
+- `System.ComponentModel.DataAnnotations.DefaultValueAttribute`
+
 **Integer vs string enumerations**
 
 JSON Schema supports integer and string enumerations. In Json.NET, enums are serialized as integer by default. However you can mark a property with the `JsonConverterAttribute` so that it is serialized as string. NJsonSchema looks for these attributes and generates the enum JSON Schema respecting this attribute: 
