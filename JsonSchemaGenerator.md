@@ -84,7 +84,7 @@ The default value of a propery can be defined using the `DefaultValueAttribute`.
 
 - `System.Runtime.Serialization.KnownTypeAttribute`
 
-It is also possible to define a static method which returns known types: https://github.com/RSuter/NJsonSchema/pull/292
+It is also possible to define a static method which returns known types (see PR [#292](https://github.com/RSuter/NJsonSchema/pull/292))
 
 **Integer vs string enumerations**
 
