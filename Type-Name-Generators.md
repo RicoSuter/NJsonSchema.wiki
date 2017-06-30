@@ -5,7 +5,10 @@ You can provide an implementation of [ITypeNameGenerator](https://github.com/NJs
 ```
 public class MyTypeNameGenerator : ITypeNameGenerator
 {
-    public string Generate(JsonSchema4 schema, string typeNameHint, IEnumerable<string> reservedTypeNames)
+    public string Generate(
+        JsonSchema4 schema, 
+        string typeNameHint, 
+        IEnumerable<string> reservedTypeNames)
     {
         ...
     }
