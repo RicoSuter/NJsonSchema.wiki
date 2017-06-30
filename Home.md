@@ -1,3 +1,5 @@
+[Roadmap](https://github.com/NSwag/NSwag/wiki/Roadmap)
+
 ## JSON Schema generator
 
 - [[XML Documentation]]
