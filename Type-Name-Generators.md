@@ -2,6 +2,8 @@ You can provide an implementation of [ITypeNameGenerator](https://github.com/NJs
 
 ## Usage
 
+Just implement an own class implementing `ITypeNameGenerator` and assign an instance of the class to the settings' property:
+
 ```
 public class MyTypeNameGenerator : ITypeNameGenerator
 {
