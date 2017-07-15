@@ -168,6 +168,7 @@ The generated C# code looks like the original code (the `JsonInheritanceConverte
 
 ```csharp
 [JsonConverter(typeof(JsonInheritanceConverter), "discriminator")]
+[JsonInheritance("Dog", typeof(Dog))]
 public partial class Animal 
 {
 	[JsonProperty("Foo", Required = Required.Default)]
