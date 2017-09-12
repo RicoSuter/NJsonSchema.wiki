@@ -109,6 +109,10 @@ public enum Gender
 
 Sets the `IsReadOnly` property on the [JsonSchema4] class and serializes to the `readonly` JSON Schema property (not serialized when `false`). 
 
+**NotNullAttribute** and **CanBeNullAttribute**
+
+Controls if a property can be null or is not nullable, the default behavior can be changed with the `DefaultReferenceTypeNullHandling` setting (default: Null). 
+
 ## Specially handled types
 
 **System.Object** and **Newtonsoft.Json.Linq.JObject**
