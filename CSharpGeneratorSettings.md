@@ -23,7 +23,8 @@ namespace MyNamespace
 {
     internal static class SerializerSettings
     {
-        public static JsonSerializerSettings TransformSettings(JsonSerializerSettings settings)
+        public static JsonSerializerSettings TransformSettings(
+            JsonSerializerSettings settings)
         {
             settings.DateParseHandling = DateParseHandling.DateTimeOffset;
             return settings;
