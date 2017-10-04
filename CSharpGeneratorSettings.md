@@ -14,8 +14,7 @@ Inherits from [[CodeGeneratorSettingsBase]]
 - **ClassStyle:** Inpc (default) | Poco
 - **JsonSerializerSettingsTransformationMethod:** (default: null) A method to transform the serializer settings. 
 
-For example, you can implement the following class and set `JsonSerializerSettingsTransformationMethod` to `MyNamespace
-.SerializerSettings.TransformSettings`: 
+For example, you can implement the following class and set the method to `MyNamespace.SerializerSettings.TransformSettings`: 
 
 ```
 namespace MyNamespace
