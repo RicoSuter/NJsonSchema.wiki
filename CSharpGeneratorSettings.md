@@ -7,11 +7,19 @@ Inherits from [[CodeGeneratorSettingsBase]]
 **Properties:** 
 
 - **Namespace:** The namespace of the generated classes
+- **ClassStyle:** Inpc (default) | Poco
 - **RequiredPropertiesMustBeDefined** (default: true)
+- **GenerateDataAnnotations** (default: true)
+- **DateType** (default: DateTime)
 - **DateTimeType** (default: DateTime)
+- **TimeType** (default: TimeSpan)
+- **TimeSpanType** (default: TimeSpan)
 - **ArrayType** (default: ObservableCollection)
 - **DictionaryType** (default: Dictionary)
-- **ClassStyle:** Inpc (default) | Poco
+- **GenerateImmutableArrayProperties**
+- **GenerateImmutableDictionaryProperties**
+- **HandleReferences:** (default: false)
+- **JsonConverters:** Additional converter classes to apply to the serializer
 - **JsonSerializerSettingsTransformationMethod:** (default: null) A method to transform the serializer settings. 
 
 **JsonSerializerSettingsTransformationMethod**
