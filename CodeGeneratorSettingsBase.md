@@ -5,10 +5,16 @@ Base settings for the TypeScript and CSharp code generators.
 
 **Properties:** 
 
+- **SchemaType** (JsonSchema | Swagger2 | OpenApi3)
 - **NullHandling** 
 - **GenerateDefaultValues** (default: true)
+- **TypeNameGenerator**
+- **TemplateFactory**
+- **ExcludedTypeNames**
+
 - **PropertyNameGenerator** 
 - **TypeNameGenerator**
+- **EnumNameGenerator**
 - **TemplateFactory**
 
 **Base settings for:**
