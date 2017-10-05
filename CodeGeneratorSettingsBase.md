@@ -11,7 +11,6 @@ Base settings for the TypeScript and CSharp code generators.
 - **TypeNameGenerator**
 - **TemplateFactory**
 - **ExcludedTypeNames**
-
 - **PropertyNameGenerator** 
 - **TypeNameGenerator**
 - **EnumNameGenerator**
