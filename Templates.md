@@ -10,6 +10,15 @@ Template types:
 - Extension points (i.e. empty templates): Can be safely overwritten
 - Other templates (i.e. templates with content): Should be only overwritten for bugfixing (please provide a PR)
 
+Tags: 
+
+- {% template Foo.Bar %}
+
+Filters: 
+
+- {{ foo | tab: 3 }}
+- {{ bar | CSharpDocs }}
+
 DotLiquid templates
 
 TextMate 
