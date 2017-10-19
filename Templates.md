@@ -3,7 +3,7 @@
 Settings: 
 
 - **UseLiquidTemplates** (default: false) - Will be removed later
-- **TemplateDirectory:** Location where template overrides are located (you should override only empty/extension templates)
+- **TemplateDirectory:** Location where template overrides are located (you should override only empty/extension templates). 
 
 Location: 
 
