@@ -2,8 +2,8 @@
 
 Location: 
 
-- [NJsonSchema.CodeGeneration.TypeScript Templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.TypeScript/Templates/Liquid)
-- [NJsonSchema.CodeGeneration.CSharp Templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.CSharp/Templates/Liquid)
+- [TypeScript templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.TypeScript/Templates/Liquid)
+- [CSharp templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.CSharp/Templates/Liquid)
 
 Template types:
 
