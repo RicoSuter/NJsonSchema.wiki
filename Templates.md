@@ -12,12 +12,14 @@ Template types:
 
 Tags: 
 
-- {% template Foo.Bar %}
+- `{% template Foo.Bar %}`
 
 Filters: 
 
-- {{ foo | tab: 3 }}
-- {{ bar | CSharpDocs }}
+- `{{ foo | tab: 3 }}`
+- `{{ bar | CSharpDocs }}`
+
+## Visual Studio
 
 DotLiquid templates
 
