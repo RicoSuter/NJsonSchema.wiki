@@ -27,7 +27,7 @@
 **Control blocks (if/for/etc.):**
 
 - Either use on one line (without -): `foo{% if condition %}bar{% endif %}baz`
-- Or on multiple lines (with - at the end): 
+- ... or on multiple lines (with - at the end): 
 
 ```
 foo
