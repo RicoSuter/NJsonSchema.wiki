@@ -24,6 +24,19 @@ Filters:
 - `{{ foo | tab: 3 }}`
 - `{{ bar | CSharpDocs }}`
 
+Control blocks (if/for/etc.)
+
+- Either use on one line (without -): `foo{% if condition %}bar{% endif %}baz`
+- Or on multiple lines (with - at the end): 
+
+```
+foo
+{% if condition -%}
+bar
+{% endif -%}
+baz
+```
+
 ## Visual Studio
 
 DotLiquid templates
