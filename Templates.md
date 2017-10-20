@@ -1,6 +1,6 @@
 (this is experimental)
 
-Settings: 
+**Settings** (available for all code generators): 
 
 - **UseLiquidTemplates** (default: false) - Will be removed later
 - **TemplateDirectory:** Location where template overrides are located (you should override only empty/extension templates). 
