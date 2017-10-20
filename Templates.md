@@ -17,7 +17,7 @@ Settings:
 
 **Tags:** 
 
-- `    {% template Foo.Bar %}`: Inserts a template with the same indentation of all lines as the tag
+- `{% template Foo.Bar %}`: Inserts a template with the same indentation of all lines as the tag
 
 **Filters:** 
 
