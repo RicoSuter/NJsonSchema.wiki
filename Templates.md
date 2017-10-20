@@ -5,26 +5,26 @@ Settings:
 - **UseLiquidTemplates** (default: false) - Will be removed later
 - **TemplateDirectory:** Location where template overrides are located (you should override only empty/extension templates). 
 
-Location: 
+**Location:** 
 
 - [TypeScript templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.TypeScript/Templates/Liquid)
 - [CSharp templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.CSharp/Templates/Liquid)
 
-Template types:
+**Template types:**
 
 - Extension templates (i.e. empty templates): Can be safely overwritten
 - Internal templates (i.e. templates with content): Should be only overwritten for bugfixing (please provide a PR)
 
-Tags: 
+**Tags:** 
 
 - `{% template Foo.Bar %}`
 
-Filters: 
+**Filters:** 
 
 - `{{ foo | tab: 3 }}`
 - `{{ bar | CSharpDocs }}`
 
-Control blocks (if/for/etc.)
+**Control blocks (if/for/etc.):**
 
 - Either use on one line (without -): `foo{% if condition %}bar{% endif %}baz`
 - Or on multiple lines (with - at the end): 
