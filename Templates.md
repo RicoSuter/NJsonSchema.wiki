@@ -37,6 +37,8 @@ bar
 baz
 ```
 
+- Use other forms only if really needed (breaks consistency)
+
 ## Visual Studio
 
 DotLiquid templates
