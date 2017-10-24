@@ -49,4 +49,6 @@ copy to `%USERPROFILE%\.vs\Extensions\`
 
 https://github.com/Shopify/liquid-tmbundle
 
+https://github.com/RSuter/NSwag/issues/263
+
 rename to liquid.plist
