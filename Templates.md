@@ -18,6 +18,7 @@
 **Tags:** 
 
 - `{% template Foo.Bar %}`: Inserts a template with the same indentation of all lines as the tag
+- `{% template %}`: Inserts the original template into an overridden template
 
 **Filters:** 
 
