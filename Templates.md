@@ -5,7 +5,7 @@
 - **UseLiquidTemplates** (default: false, setting will be removed as soon as templates work as expected)
 - **TemplateDirectory:** Location where template overrides are located (you should override only empty/extension templates). 
 
-**Location:** 
+**Default Templates:**
 
 - [TypeScript templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.TypeScript/Templates/Liquid)
 - [CSharp templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.CSharp/Templates/Liquid)
