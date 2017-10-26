@@ -1,4 +1,4 @@
-**Information:** To use the new template engine (DotLiquid) you need to enable UseLiquidTemplates. The old T4 templates and the UseLiquidTemplates setting will be removed soon. 
+**Information:** To use the new template engine (DotLiquid) you need to enable the setting **UseLiquidTemplates**. The old T4 templates and the UseLiquidTemplates setting will be removed soon...
 
 **Settings** (available for all code generators): 
 
