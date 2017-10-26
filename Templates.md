@@ -13,7 +13,7 @@
 **Template types:**
 
 - Extension templates (i.e. empty templates): Can be safely overwritten
-- Internal templates (i.e. templates with content): Should be only overwritten for bugfixing (please provide a PR)
+- Internal templates (i.e. templates with content): Should be only overwritten for bugfixing (please provide a PR) or when also inserting the original template with `{% template %}`
 
 **Tags:** 
 
