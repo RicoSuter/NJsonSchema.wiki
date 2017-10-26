@@ -14,7 +14,7 @@
         - Class.Property.Annotations
 - [CSharp templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.CSharp/Templates/Liquid)
     - Extension templates: 
-        - none
+        - none (please create issue for new extension templates)
 
 **Template types:**
 
