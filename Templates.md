@@ -1,3 +1,5 @@
+**Overriding templates is still experimental, template names and models are not stable yet.**
+
 **Information:** To use the new template engine (DotLiquid) you need to enable the setting **UseLiquidTemplates**. The old T4 templates and the UseLiquidTemplates setting will be removed soon...
 
 **Settings** (available for all code generators): 
