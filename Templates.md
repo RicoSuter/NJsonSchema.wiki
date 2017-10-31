@@ -48,7 +48,10 @@ baz
 
 - Use other forms only if really needed (breaks consistency)
 
-## Visual Studio
+## Development
+
+Notepad++ language for Liquid: [liquid_notepadpp.zip](https://github.com/RSuter/NSwag/files/1410369/liquid_notepadpp.zip)
+
 
 DotLiquid templates
 
