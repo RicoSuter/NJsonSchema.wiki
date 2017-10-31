@@ -51,16 +51,3 @@ baz
 ## Development
 
 Notepad++ language for Liquid: [liquid_notepadpp.zip](https://github.com/RSuter/NSwag/files/1410369/liquid_notepadpp.zip)
-
-
-DotLiquid templates
-
-TextMate 
-
-copy to `%USERPROFILE%\.vs\Extensions\`
-
-https://github.com/Shopify/liquid-tmbundle
-
-https://github.com/RSuter/NSwag/issues/263
-
-rename to liquid.plist
