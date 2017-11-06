@@ -30,8 +30,8 @@
 
 **Filters:** 
 
-- `{{ foo | tab: 3 }}`
-- `{{ bar | CSharpDocs: 2 }}`
+- `{{ foo | tab }}`
+- `{{ bar | csharpdocs }}`
 
 **Control blocks (if/for/etc.):**
 
