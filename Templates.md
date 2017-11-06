@@ -9,12 +9,12 @@
 
 **Default Templates:**
 
-- [CSharp templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.CSharp/Templates/Liquid)
+- [CSharp templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.CSharp/Templates)
     - Extension templates: 
         - Class.Annotations
         - Class.Constructor
         - Class.Property.Annotations
-- [TypeScript templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.TypeScript/Templates/Liquid)
+- [TypeScript templates](https://github.com/RSuter/NJsonSchema/tree/master/src/NJsonSchema.CodeGeneration.TypeScript/Templates)
     - Extension templates: 
         - none (please create issue for new extension templates)
 
