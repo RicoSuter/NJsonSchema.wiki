@@ -17,20 +17,20 @@ var schema = await JsonSchema4.FromTypeAsync<Person>();
 
 ## Supported C# attributes/annotations
 
-**The property name**
+### The property name
 
 - `Newtonsoft.Json.JsonPropertyAttribute`
 - `System.Runtime.Serialization.DataMemberAttribute`
 
 One of the attributes define the name of the property (`JsonPropertyAttribute` wins). 
 
-**The property title**
+### The property title
 
 - `System.ComponentModel.DataAnnotations.DisplayAttribute` (`Name` property)
 
 The `Name` of the `DisplayAttribute` attribute is used as property `title`. 
 
-**The property description**
+### The property description
 
 - `System.ComponentModel.DescriptionAttribute`
 - `System.ComponentModel.DataAnnotations.DisplayAttribute` (`Description` property)
@@ -38,7 +38,7 @@ The `Name` of the `DisplayAttribute` attribute is used as property `title`.
 
 Sets the `description` field of the property. Wins over an existing XML documentation for the property. 
 
-**Define required properties**
+### Define required properties
 
 - `System.ComponentModel.DataAnnotations.RequiredAttribute`
 
@@ -48,19 +48,19 @@ Adds the property to the list of required properties and defines the property as
 
 Additionally the `NullValueHandling` property of the `JsonPropertyAttribute` defines whether the property is required (`AllowNull` or `Always`) or allows null (`AllowNull`). 
 
-**The property validation pattern/regex**
+### The property validation pattern/regex
 
 - `System.ComponentModel.DataAnnotations.RegularExpressionAttribute`
 
 Sets the `pattern` regex validation field for the property. 
 
-**The number minimum and maximum values**
+### The number minimum and maximum values
 
 - `System.ComponentModel.DataAnnotations.RangeAttribute`
 
 Sets the `minimum` and `maximum` validation fields of the property. 
 
-**The string minLength and maxLength values**
+### The string minLength and maxLength values
 
 - `System.ComponentModel.DataAnnotations.MinLengthAttribute`
 - `System.ComponentModel.DataAnnotations.MaxLengthAttribute`
@@ -74,19 +74,19 @@ The property must be a string.
 
 The property must be an array. 
 
-**Define default values**
+### Define default values
 
 The default value of a propery can be defined using the `DefaultValueAttribute`. This sets the `default` property of the JSON Schema and is then used in the generated DTOs while initializing the objects. 
 
 - `System.ComponentModel.DataAnnotations.DefaultValueAttribute`
 
-**Define known types to include in generation**
+### Define known types to include in generation
 
 - `System.Runtime.Serialization.KnownTypeAttribute`
 
 It is also possible to define a static method which returns known types (see PR [#292](https://github.com/RSuter/NJsonSchema/pull/292))
 
-**Integer vs string enumerations**
+### Integer vs string enumerations
 
 JSON Schema supports integer and string enumerations. In Json.NET, enums are serialized as integer by default. However you can mark a property with the `JsonConverterAttribute` so that it is serialized as string. NJsonSchema looks for these attributes and generates the enum JSON Schema respecting this attribute: 
 
@@ -103,7 +103,7 @@ public enum Gender
 }
 ```
 
-**Read-only property**
+### Read-only property
 
 - `System.ComponentModel.ReadOnlyAttribute`
 
