@@ -103,6 +103,8 @@ public enum Gender
 }
 ```
 
+Also see [[Enums]]
+
 ### Read-only property
 
 - `System.ComponentModel.ReadOnlyAttribute`
