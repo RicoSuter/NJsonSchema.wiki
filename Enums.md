@@ -2,10 +2,12 @@ The enums in JSON Schema are only used to validate JSON data. This is why you ca
 
 Also see [Integer vs String enumerations](https://github.com/RSuter/NJsonSchema/wiki/JsonSchemaGenerator#integer-vs-string-enumerations)
 
-## Enums in CSharp
+## Globally enable string enum serialization in ASP.NET Core
 
-TODO
-
-## Enums in TypeScript
-
-TODO
+```
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddMvc()
+        .AddJsonOptions(options => 
+            options.SerializerSettings.Converters.Add(new StringEnumConverter()));
+```
