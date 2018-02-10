@@ -96,6 +96,8 @@ The default value of a propery can be defined using the `DefaultValueAttribute`.
 
 It is also possible to define a static method which returns known types (see PR [#292](https://github.com/RSuter/NJsonSchema/pull/292))
 
+Also see [[Inheritance]].
+
 ### Integer vs string enumerations
 
 JSON Schema supports integer and string enumerations. In Json.NET, enums are serialized as integer by default. However you can mark a property with the `JsonConverterAttribute` so that it is serialized as string. NJsonSchema looks for these attributes and generates the enum JSON Schema respecting this attribute: 
