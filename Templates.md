@@ -1,5 +1,3 @@
-**Overriding templates is still experimental, template names and models are not stable yet.**
-
 **Settings** (available for all code generators): 
 
 - **TemplateDirectory:** Location where template overrides are located (you should override only empty/extension templates). 
