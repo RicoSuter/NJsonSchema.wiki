@@ -4,7 +4,7 @@ Also see [Integer vs String enumerations](https://github.com/RSuter/NJsonSchema/
 
 ## Globally enable string enum serialization in ASP.NET Core
 
-```
+```csharp
 public void ConfigureServices(IServiceCollection services)
 {
     services.AddMvc()
