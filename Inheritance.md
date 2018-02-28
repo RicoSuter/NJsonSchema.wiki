@@ -23,6 +23,8 @@ public class Dog : Animal
 }
 ```
 
+Note: because of [an implementation detail](https://github.com/RSuter/NJsonSchema/blob/0f71480bdbd67c1ab2ae5584f8377a3cdd823e6b/src/NJsonSchema/Generation/JsonSchemaGenerator.cs#L574), you must define a `public` method when using the [`KnownType(String)`](https://docs.microsoft.com/en-gb/dotnet/api/system.runtime.serialization.knowntypeattribute.-ctor#Overloads) overload.
+
 An instance of `Container` is then serialized to the following JSON: 
 
 ```json
