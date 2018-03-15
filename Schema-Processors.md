@@ -12,6 +12,8 @@ public class MySchemaProcessor : ISchemaProcessor
         ...
     }
 }
+
+settings.SchemaProcessors.Add(new MySchemaProcessor());
 ```
 
 ## Apply a processor to a specific type
