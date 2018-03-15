@@ -1,6 +1,6 @@
 With a schema processor, you can modify each generated schema after it has been generated. 
 
-# Apply a processor to all schemas
+## Apply a processor to all schemas
 
 Just implement the `ISchemaProcessor` and add an instance of the processor to the `SchemaProcessors` list of the `JsonSchemaGeneratorSettings`.
 
@@ -14,7 +14,7 @@ public class MySchemaProcessor : ISchemaProcessor
 }
 ```
 
-# Apply a processor to a specific type
+## Apply a processor to a specific type
 
 ```csharp
 [JsonSchemaProcessor(typeof(MySchemaProcessor))]
