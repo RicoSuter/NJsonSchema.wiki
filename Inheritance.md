@@ -208,3 +208,5 @@ internal class JsonInheritanceConverter : JsonConverter
 	...
 }
 ```
+
+TODO: Document advanced usage and new features: https://github.com/RSuter/NJsonSchema/commit/4b2c224585360b3b2c03143870f001b1c23395b6
