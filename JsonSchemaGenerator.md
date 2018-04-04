@@ -129,9 +129,9 @@ Controls if a property can be null or is not nullable, the default behavior can 
 
 ## Specially handled types
 
-**System.Object** and **Newtonsoft.Json.Linq.JObject**
+**System.Object**, **Newtonsoft.Json.Linq.JObject** and **ExpandoObject**
 
-Handled as "any" type (JSON type 'Object' and `AllowAdditionalProperties = true`).
+Handled as "any" type (JSON type 'Object' and `AllowAdditionalProperties = true`), results in a dictionary.
 
 **System.Exception**
 
