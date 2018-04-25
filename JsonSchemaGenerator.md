@@ -6,7 +6,7 @@ The `JsonSchemaGenerator` creates a [[JsonSchema4]] from a given C# type via ref
 ```cs
 var settings = new JsonSchemaGeneratorSettings();
 var generator = new JsonSchemaGenerator(settings);
-var schema = await generator.GenerateAsync<JsonSchema4>(typeof(Person));
+var schema = await generator.GenerateAsync<Person>();
 ```
 
 The `JsonSchema4.FromTypeAsync()` method is a shortcut to use the `JsonSchemaGenerator`: 
