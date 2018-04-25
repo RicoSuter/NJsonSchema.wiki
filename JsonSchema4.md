@@ -15,7 +15,7 @@ foreach (var error in errors)
 schema = await JsonSchema4.FromJsonAsync(schemaData);
 ```
 
-To customize the JSON Schema generation, use the [[JsonSchemaGeneratorGenerator]].
+To customize the JSON Schema generation, use the [[JsonSchemaGenerator]].
 
 ## ExtensionData property
 
