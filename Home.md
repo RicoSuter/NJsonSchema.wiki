@@ -4,6 +4,8 @@
 
 [[JsonSchemaGenerator]]
 
+Topics: 
+
 - [[XML Documentation]]: Loading C# code documentation
 - [[Enums]]: string and integer handling
 - [[Inheritance]] with Swagger or OpenAPI discriminators
@@ -15,6 +17,14 @@
 - [[Schema Processors]]: Post process the generation of the schema or child schemas
 
 ## Code generators
+
+Package: **NJsonSchema.CodeGeneration.* **
+
+* [[CSharpGenerator]]
+    * [[CSharpGeneratorSettings]]
+* [[TypeScriptGenerator]]
+    * [[TypeScriptGeneratorSettings]]
+* ([[CodeGeneratorSettingsBase]])
 
 ### Customizations
 
@@ -31,11 +41,3 @@ Package: **NJsonSchema**
 * [[JsonSchemaValidator]]: If you need more control over the validation process
 * [[JsonSchemaGenerator]]
     * [[JsonSchemaGeneratorSettings]]
-
-Package: **NJsonSchema.CodeGeneration**
-
-* [[CSharpGenerator]]
-    * [[CSharpGeneratorSettings]]
-* [[TypeScriptGenerator]]
-    * [[TypeScriptGeneratorSettings]]
-* ([[CodeGeneratorSettingsBase]])
