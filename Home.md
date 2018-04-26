@@ -2,14 +2,14 @@
 
 ## JSON Schema Manipulation
 
-Package: **NJsonSchema**
+NuGet Package: **NJsonSchema**
 
 * [[JsonSchema4]]: Read, modify and write JSON Schemas
 * [[JsonSchemaValidator]]: If you need more control over the validation process
 
 ## JSON Schema
 
-Package: **NJsonSchema**
+NuGet Package: **NJsonSchema**
 
 * [[JsonSchemaGenerator]]: Generate JSON Schemas from .NET Types via Reflection
     * [[JsonSchemaGeneratorSettings]]
@@ -28,7 +28,7 @@ Topics:
 
 ## Code Generators
 
-Package: **NJsonSchema.CodeGeneration**
+NuGet Packages: **NJsonSchema.CodeGeneration**
 
 * [[CSharpGenerator]]
     * [[CSharpGeneratorSettings]]
