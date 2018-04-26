@@ -1,13 +1,13 @@
 [Roadmap](https://github.com/NSwag/NSwag/wiki/Roadmap) | [[SDK Development|SDK Development]] | [[Contribute]]
 
-## JSON Schema Manipulation
+## JSON Schema
 
 NuGet Package: **NJsonSchema**
 
 * [[JsonSchema4]]: Read, modify and write JSON Schemas
 * [[JsonSchemaValidator]]: If you need more control over the validation process
 
-## JSON Schema
+## JSON Schema Generators
 
 NuGet Package: **NJsonSchema**
 
