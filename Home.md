@@ -2,14 +2,19 @@
 
 ## JSON Schema generator
 
-- [[XML Documentation]]
-- [[Enums]]
-- [[Inheritance]]
+- [[XML Documentation]]: Loading C# code documentation
+- [[Enums]]: string and integer handling
+- [[Inheritance]] with Swagger or OpenAPI discriminators
+
+### Customizations
+
 - [[Custom Schema Properties]]: Add custom properties to the generated JSON objects (e.g. "x-documentation-link").
 - [[Type Mappers]]: Type mappers allow you to generate a custom JSON Schema for a given .NET type. 
 - [[Schema Processors]]: Post process the generation of the schema or child schemas
 
 ## Code generators
+
+### Customizations
 
 - [[Property Name Generators]]: Customize the names of property names
 - [[Schema Name Generators]]: Customize the names of schema 'definitions' keys.
