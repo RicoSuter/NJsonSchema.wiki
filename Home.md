@@ -2,6 +2,8 @@
 
 ## JSON Schema generator
 
+[[JsonSchemaGenerator]]
+
 - [[XML Documentation]]: Loading C# code documentation
 - [[Enums]]: string and integer handling
 - [[Inheritance]] with Swagger or OpenAPI discriminators
