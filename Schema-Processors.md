@@ -25,3 +25,5 @@ public class MyType
     ...
 }
 ```
+
+TODO: Add sample from here: https://github.com/RSuter/NSwag/wiki/Document-Processors-and-Operation-Processors#sample-add-additional-types-from-an-assembly
