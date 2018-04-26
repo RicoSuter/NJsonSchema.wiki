@@ -4,14 +4,14 @@
 
 Package: **NJsonSchema**
 
-* [[JsonSchema4]]
+* [[JsonSchema4]]: Read, modify and write JSON Schemas
 * [[JsonSchemaValidator]]: If you need more control over the validation process
 
 ## JSON Schema
 
 Package: **NJsonSchema**
 
-* [[JsonSchemaGenerator]]
+* [[JsonSchemaGenerator]]: Generate JSON Schemas from .NET Types via Reflection
     * [[JsonSchemaGeneratorSettings]]
 
 Topics: 
