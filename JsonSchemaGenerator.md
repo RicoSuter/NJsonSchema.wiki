@@ -15,6 +15,19 @@ The `JsonSchema4.FromTypeAsync()` method is a shortcut to use the `JsonSchemaGen
 var schema = await JsonSchema4.FromTypeAsync<Person>();
 ```
 
+To generate multiple types into the same schema, you have to reuse the schema resolver:
+
+```cs
+var settings = new JsonSchemaGeneratorSettings();
+
+var schema = new JsonSchema4();
+var resolver = new JsonSchemaResolver(schema, Settings);
+var generator = new JsonSchemaGenerator(settings);
+
+await generator.GenerateAsync(typeof(MyRootType), null, schema, resolver);
+await generator.GenerateAsync(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
+```
+
 ## Provided NJsonSchema attributes
 
 - [[JsonSchemaAttribute]]
