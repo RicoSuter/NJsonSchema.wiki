@@ -24,4 +24,6 @@ C# client generator:
 
 - Generates DTOs with [Flags] attribute when the setting `EnforceFlagEnums` or `x-flagEnum` is set to `true`
 
+This feature is currently not supported in the TypeScript code generators: https://github.com/RSuter/NJsonSchema/issues/719
+
 PR: https://github.com/RSuter/NJsonSchema/pull/713
