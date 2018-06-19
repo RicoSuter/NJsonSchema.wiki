@@ -16,11 +16,11 @@ public void ConfigureServices(IServiceCollection services)
 
 NJsonSchema supports flags enums. Because this feature is not natively supported in JSON Schema, and custom extension properties are required, we recommend to avoid flags enums and use enum arrays instead. 
 
-C# schema generator: 
+[[JsonSchemaGenerator]]: 
 
 - Generates the custom extension `x-flagEnum` for enums with the `[Flags]` attribute (boolean, default: false)
 
-C# client generator: 
+[[CSharpGenerator]]: 
 
 - Generates DTOs with [Flags] attribute when the setting `EnforceFlagEnums` or `x-flagEnum` is set to `true`
 
