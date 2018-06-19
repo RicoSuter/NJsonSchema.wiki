@@ -11,3 +11,17 @@ public void ConfigureServices(IServiceCollection services)
         .AddJsonOptions(options => 
             options.SerializerSettings.Converters.Add(new StringEnumConverter()));
 ```
+
+## Flags enums
+
+NJsonSchema supports flags enums. Because this feature is not natively supported in JSON Schema, and custom extension properties are required, we recommend to avoid flags enums and use enum arrays instead. 
+
+C# schema generator: 
+
+- Generates the custom extension `x-flagEnum` for enums with the `[Flags]` attribute (boolean, default: false)
+
+C# client generator: 
+
+- Generates DTOs with [Flags] attribute when the setting `EnforceFlagEnums` or `x-flagEnum` is set to `true`
+
+PR: https://github.com/RSuter/NJsonSchema/pull/713
