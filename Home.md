@@ -25,8 +25,7 @@ Topics:
 - [[Custom Schema Properties]]: Add custom properties to the generated JSON objects (e.g. "x-documentation-link").
 - [[Type Mappers]]: Type mappers allow you to generate a custom JSON Schema for a given .NET type. 
 - [[Schema Processors]]: Post process the generation of the schema or child schemas. 
-- [[Value Generators]]: https://github.com/RSuter/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/ValueGeneratorBase.cs
-
+- [[Value Generators]]: Converts JSON Schema default values to C# or TypeScript specific values
 ## Code Generators
 
 NuGet Packages: **NJsonSchema.CodeGeneration**
