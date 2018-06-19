@@ -18,7 +18,7 @@ NJsonSchema supports flags enums. Because this feature is not natively supported
 
 [[JsonSchemaGenerator]]: 
 
-- Generates the custom extension `x-flagEnum` for enums with the `[Flags]` attribute (boolean, default: false)
+- Generates the custom extension `x-flagEnum` (property `JsonSchema4.IsFlagEnumeration`) for enums with the `[Flags]` attribute (boolean, default: false)
 
 [[CSharpGenerator]]: 
 
