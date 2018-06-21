@@ -148,6 +148,10 @@ Controls if a property can be null or is not nullable, the default behavior can 
 
 Handled as "any" type (JSON type 'Object' and `AllowAdditionalProperties = true`), results in a dictionary.
 
+**Newtonsoft.Json.Linq.JArray**
+
+Handled as "any" array type
+
 **System.Exception**
 
 Only the properties "InnerException", "Message", "Source", "StackTrace" are generated. 
