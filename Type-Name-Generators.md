@@ -4,7 +4,7 @@ You can provide an implementation of [ITypeNameGenerator](https://github.com/NJs
 
 Just implement an own class implementing `ITypeNameGenerator` and assign an instance of the class to the settings' property:
 
-```
+```csharp
 public class MyTypeNameGenerator : ITypeNameGenerator
 {
     public string Generate(
