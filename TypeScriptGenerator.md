@@ -40,4 +40,4 @@ An import can be filtered out in the generated code with the `// ignore` comment
 
 ## See also
 
-https://github.com/RSuter/NSwag/wiki/SwaggerToTypeScriptClientGenerator#datetime-handling
+[Datetime handling (e.g. MomentJS)](https://github.com/RSuter/NSwag/wiki/SwaggerToTypeScriptClientGenerator#datetime-handling)
