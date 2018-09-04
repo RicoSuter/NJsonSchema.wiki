@@ -1,4 +1,4 @@
-The [[JsonSchemaGenerator]] automatically loads .NET XML Documentation files to populate the JSON Schema/Swagger/OpenAPI attributes `summary`, `description` and others. The XML file is searched in the directory of the type's assembly with the assembly file name but with the file extension `.xml`. This xmlfile is only generated when enabled in the project settings.
+The [[JsonSchemaGenerator]] automatically loads .NET XML Documentation files to populate the JSON Schema/Swagger/OpenAPI attributes `summary`, `description` and others. The XML file is searched in the directory of the type's assembly with the assembly file name but with the file extension `.xml`. This XML file is only generated when enabled in the project settings.
 
 The XML Documentation reader uses reflection to support multiple platforms in a single PCL. In order to work, following types must be available: 
 
