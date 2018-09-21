@@ -1,0 +1,1 @@
+`Validate(string jsonData)` returns a collection of validation errors or throws a `JsonReaderException` exception if the JSON data cannot be processed. 
