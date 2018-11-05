@@ -2,7 +2,7 @@
 
 The `SampleJsonSchemaGenerator` generates a [[JSON Schema|JsonSchema4]] from sample JSON data.
 
-```csharp```
+```csharp
 var schema = JsonSchema4.FromSampleJson("...");
 ```
 
