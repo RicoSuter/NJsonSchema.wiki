@@ -13,6 +13,7 @@ NuGet Package: **NJsonSchema**
 
 * [[JsonSchemaGenerator]]: Generate JSON Schemas from .NET Types via Reflection. 
     * [[JsonSchemaGeneratorSettings]]
+* [[SampleJsonSchemaGenerator]]: Generate JSON Schemas from sample JSON data
 
 Topics: 
 
