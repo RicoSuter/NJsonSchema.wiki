@@ -46,7 +46,7 @@ And the generated JSON Schema for the `Container` looks like:
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
   "type": "object",
-  "x-typeName": "Container",
+  "title": "Container",
   "additionalProperties": false,
   "properties": {
     "Animal": {
@@ -63,7 +63,6 @@ And the generated JSON Schema for the `Container` looks like:
   "definitions": {
     "Dog": {
       "type": "object",
-      "x-typeName": "Dog",
       "additionalProperties": false,
       "properties": {
         "Bar": {
@@ -81,7 +80,6 @@ And the generated JSON Schema for the `Container` looks like:
     },
     "Animal": {
       "type": "object",
-      "x-typeName": "Animal",
       "discriminator": "discriminator",
       "additionalProperties": false,
       "required": [
@@ -213,3 +211,7 @@ internal class JsonInheritanceConverter : JsonConverter
 ```
 
 TODO: Document advanced usage and new features: https://github.com/RSuter/NJsonSchema/commit/4b2c224585360b3b2c03143870f001b1c23395b6
+
+## Flatten inheritance hierarchy
+
+To avoid generating a new schema for an base class and instead merge the inherited properties into the class, use the `JsonSchemaFlattenAttribute` on a class or set the global `FlattenInheritanceHierarchy` setting to `true`. 
