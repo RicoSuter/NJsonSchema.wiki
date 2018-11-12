@@ -1,7 +1,7 @@
 - **Package:** NJsonSchema
 - **Settings:** [[JsonSchemaGeneratorSettings]]
 
-The `JsonSchemaGenerator` creates a [[JsonSchema4]] from a given C# type via reflection: 
+The `JsonSchemaGenerator` creates a [[JsonSchema4]] (or Swagger/OpenAPI model schema) from a given C# type via reflection and the Newtonsoft.Json contract resolver: 
 
 ```cs
 var settings = new JsonSchemaGeneratorSettings();
@@ -20,11 +20,11 @@ To generate multiple types into the same schema, you have to reuse the schema re
 ```cs
 var settings = new JsonSchemaGeneratorSettings();
 
-var schema = new JsonSchema4();
-var resolver = new JsonSchemaResolver(schema, Settings);
+var schema = new JsonSchema4(); // the schema to write into
+var resolver = new JsonSchemaResolver(schema, settings); // used to add and retrieve schemas from the 'definitions'
 var generator = new JsonSchemaGenerator(settings);
 
-await generator.GenerateAsync(typeof(MyRootType), null, schema, resolver);
+await generator.GenerateAsync(typeof(MyRootType), null, schema, resolver); // generate root schema
 await generator.GenerateAsync(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
 ```
 
@@ -39,6 +39,7 @@ await generator.GenerateAsync(typeof(MyAdditionalType), resolver); // will be ad
 - [[MultipleOfAttribute]]
 - [[CanBeNullAttribute]]
 - [[NotNullAttribute]]
+- [[JsonSchemaFlattenAttribute]]: Same as the `FlattenInheritanceHierachry` setting but for a single class. 
 
 ## Supported C# attributes/annotations
 
