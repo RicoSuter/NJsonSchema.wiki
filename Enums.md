@@ -27,3 +27,5 @@ NJsonSchema supports flags enums. Because this feature is not natively supported
 This feature is currently not supported in the [[TypeScriptGenerator]]: See [#719](https://github.com/RSuter/NJsonSchema/issues/719)
 
 PR: https://github.com/RSuter/NJsonSchema/pull/713
+
+TODO: Update wiki with explanation here: https://github.com/RSuter/NSwag/issues/1234#issuecomment-470519135
