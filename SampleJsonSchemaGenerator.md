@@ -1,9 +1,9 @@
 - **Package:** NJsonSchema
 
-The `SampleJsonSchemaGenerator` generates a [[JSON Schema|JsonSchema4]] from sample JSON data.
+The `SampleJsonSchemaGenerator` generates a [[JSON Schema|JsonSchema]] from sample JSON data.
 
 ```csharp
-var schema = JsonSchema4.FromSampleJson("...");
+var schema = JsonSchema.FromSampleJson("...");
 var schemaJson = schema.ToJson();
 ```
 

@@ -2,7 +2,7 @@ Usage:
 
 ```csharp
 var data = "{...}";
-var schema = await JsonSchema4.FromJsonAsync("{...}");
+var schema = await JsonSchema.FromJsonAsync("{...}");
 var validator = new JsonSchemaValidator();
 var result = validator.Validate(data, schema);
 ```
@@ -11,7 +11,7 @@ If you don't need to customize the validator, you can just call the `Validate()`
 
 ```csharp
 var data = "{...}";
-var schema = await JsonSchema4.FromJsonAsync("{...}");
+var schema = await JsonSchema.FromJsonAsync("{...}");
 var result = schema.Validate(data);
 ```
 

@@ -1,7 +1,7 @@
 - **Package:** NJsonSchema
 - **Settings:** [[JsonSchemaGeneratorSettings]]
 
-The `JsonSchemaGenerator` creates a [[JsonSchema4]] (or Swagger/OpenAPI model schema) from a given C# type via reflection and the Newtonsoft.Json contract resolver: 
+The `JsonSchemaGenerator` creates a [[JsonSchema]] (or Swagger/OpenAPI model schema) from a given C# type via reflection and the Newtonsoft.Json contract resolver: 
 
 ```cs
 var settings = new JsonSchemaGeneratorSettings();
@@ -9,10 +9,10 @@ var generator = new JsonSchemaGenerator(settings);
 var schema = await generator.GenerateAsync<Person>();
 ```
 
-The `JsonSchema4.FromTypeAsync()` method is a shortcut to use the `JsonSchemaGenerator`: 
+The `JsonSchema.FromTypeAsync()` method is a shortcut to use the `JsonSchemaGenerator`: 
 
 ```cs
-var schema = await JsonSchema4.FromTypeAsync<Person>();
+var schema = await JsonSchema.FromTypeAsync<Person>();
 ```
 
 To generate multiple types into the same schema, you have to reuse the schema resolver:
@@ -20,7 +20,7 @@ To generate multiple types into the same schema, you have to reuse the schema re
 ```cs
 var settings = new JsonSchemaGeneratorSettings();
 
-var schema = new JsonSchema4(); // the schema to write into
+var schema = new JsonSchema(); // the schema to write into
 var resolver = new JsonSchemaResolver(schema, settings); // used to add and retrieve schemas from the 'definitions'
 var generator = new JsonSchemaGenerator(settings);
 
@@ -137,7 +137,7 @@ Also see [[Enums]]
 
 - `System.ComponentModel.ReadOnlyAttribute`
 
-Sets the `IsReadOnly` property on the [JsonSchema4] class and serializes to the `readonly` JSON Schema property (not serialized when `false`). 
+Sets the `IsReadOnly` property on the [JsonSchema] class and serializes to the `readonly` JSON Schema property (not serialized when `false`). 
 
 **NotNullAttribute** and **CanBeNullAttribute**
 

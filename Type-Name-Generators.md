@@ -8,7 +8,7 @@ Just implement an own class implementing `ITypeNameGenerator` and assign an inst
 public class MyTypeNameGenerator : ITypeNameGenerator
 {
     public string Generate(
-        JsonSchema4 schema, 
+        JsonSchema schema, 
         string typeNameHint, 
         IEnumerable<string> reservedTypeNames)
     {

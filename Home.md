@@ -4,10 +4,10 @@
 
 NuGet Package: **NJsonSchema**
 
-* [[JsonSchema4]]: Read, modify and write JSON Schemas
+* [[JsonSchema]]: Read, modify and write JSON Schemas
 * [[JsonSchemaValidator]]: If you need more control over the validation process
 
-## JSON Schema Generators
+## JSON Schema generators
 
 NuGet Package: **NJsonSchema**
 
