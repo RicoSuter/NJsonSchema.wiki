@@ -24,7 +24,7 @@ var schema = new JsonSchema(); // the schema to write into
 var resolver = new JsonSchemaResolver(schema, settings); // used to add and retrieve schemas from the 'definitions'
 var generator = new JsonSchemaGenerator(settings);
 
-await generator.GenerateAsync(typeof(MyRootType), null, schema, resolver); // generate root schema
+await generator.GenerateAsync(typeof(MyRootType), schema, resolver); // generate root schema
 await generator.GenerateAsync(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
 ```
 
