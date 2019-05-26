@@ -4,7 +4,7 @@ Type: **NJsonSchema.JsonSchema**
 The `JsonSchema` class can be used as follows: 
 
 ```cs
-var schema = await JsonSchema.FromTypeAsync<Person>();
+var schema = JsonSchema.FromType<Person>();
 var schemaData = schema.ToJson();
 
 var jsonData = "{...}";

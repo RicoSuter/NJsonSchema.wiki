@@ -6,13 +6,13 @@ The `JsonSchemaGenerator` creates a [[JsonSchema]] (or Swagger/OpenAPI model sch
 ```cs
 var settings = new JsonSchemaGeneratorSettings();
 var generator = new JsonSchemaGenerator(settings);
-var schema = await generator.GenerateAsync<Person>();
+var schema = generator.Generate<Person>();
 ```
 
-The `JsonSchema.FromTypeAsync()` method is a shortcut to use the `JsonSchemaGenerator`: 
+The `JsonSchema.FromType()` method is a shortcut to use the `JsonSchemaGenerator`: 
 
 ```cs
-var schema = await JsonSchema.FromTypeAsync<Person>();
+var schema = JsonSchema.FromType<Person>();
 ```
 
 To generate multiple types into the same schema, you have to reuse the schema resolver:
@@ -24,8 +24,8 @@ var schema = new JsonSchema(); // the schema to write into
 var resolver = new JsonSchemaResolver(schema, settings); // used to add and retrieve schemas from the 'definitions'
 var generator = new JsonSchemaGenerator(settings);
 
-await generator.GenerateAsync(typeof(MyRootType), schema, resolver); // generate root schema
-await generator.GenerateAsync(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
+generator.Generate(typeof(MyRootType), schema, resolver); // generate root schema
+generator.Generate(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
 ```
 
 ## Provided NJsonSchema attributes
