@@ -7,7 +7,7 @@ Just implement the `ISchemaProcessor` and add an instance of the processor to th
 ```csharp
 public class MySchemaProcessor : ISchemaProcessor
 {
-    public Task ProcessAsync(SchemaProcessorContext context)
+    public void Process(SchemaProcessorContext context)
     {
         ...
     }
