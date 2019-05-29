@@ -125,6 +125,8 @@ public class Animal
     ...
 ```
 
+**Important:** This can only expressed with OpenAPI 3 and should not be used for Swagger 2 because there the discriminator value must be match the schema name.
+
 ### Generate code
 
 From this JSON Schema you can now generate C# or TypeScript code which correctly processes the discriminator field. 
