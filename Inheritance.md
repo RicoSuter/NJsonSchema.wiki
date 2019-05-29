@@ -125,7 +125,7 @@ public class Animal
     ...
 ```
 
-**Important:** This can only expressed with OpenAPI 3 and should not be used for Swagger 2 because there the discriminator value must be match the schema name.
+**Important:** In Swagger 2 the schema name and discriminator values must match because the spec cannot express different names. This has been fixed in OpenAPI 3 with a new inheritance description model.
 
 ### Generate code
 
