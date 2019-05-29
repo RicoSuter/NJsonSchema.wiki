@@ -101,6 +101,30 @@ And the generated JSON Schema for the `Container` looks like:
 }
 ```
 
+#### Change discriminator values
+
+If you need to change the discriminator values for your type (i.e. they should differ from the actual type names), use an own implementation of the `JsonInheritanceConverter`: 
+
+```csharp
+public class CustomJsonInheritanceConverter : JsonInheritanceConverter
+{
+    public CustomJsonInheritanceConverter(string name) : base(name)
+    {
+    }
+
+    public override string GetDiscriminatorValue(System.Type type)
+    {
+        return type.Name.ToLowerInvariant();
+    }
+}
+
+[JsonConverter(typeof(CustomJsonInheritanceConverter), "discriminator")]
+[KnownType(typeof(Dog))]
+public class Animal
+{
+    ...
+```
+
 ### Generate code
 
 From this JSON Schema you can now generate C# or TypeScript code which correctly processes the discriminator field. 
