@@ -112,9 +112,14 @@ public class CustomJsonInheritanceConverter : JsonInheritanceConverter
     {
     }
 
-    public override string GetDiscriminatorValue(System.Type type)
+    public override string GetDiscriminatorValue(Type type)
     {
-        return type.Name.ToLowerInvariant();
+        return type.Name.Replace("Dto", string.Empty);
+    }
+
+    protected override Type GetDiscriminatorType(JObject jObject, Type objectType, string discriminatorValue)
+    {
+        return base.GetDiscriminatorType(jObject, objectType, discriminatorValue + "Dto");
     }
 }
 
