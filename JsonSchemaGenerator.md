@@ -210,3 +210,4 @@ A property is ignored when either
 
 1. The property is marked with the `JsonIgnoreAttribute` property
 2. The class has a `DataContractAttribute` attribute and the property has no `DataMemberAttribute` and no `JsonPropertyAttribute`
+3. It is excluded with the Newtonsoft.Json serializer contract
