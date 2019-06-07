@@ -14,7 +14,7 @@ public void ConfigureServices(IServiceCollection services)
 
 ## Flags enums
 
-NJsonSchema supports flags enums. Because this feature is not natively supported in JSON Schema, and custom extension properties are required, we recommend to avoid flags enums and use enum arrays instead (PR: #713). 
+NJsonSchema supports flags enums. Because this feature is not natively supported in JSON Schema, and custom extension properties are required, we recommend to avoid flags enums and use enum arrays instead (PR: [#713](https://github.com/RSuter/NJsonSchema/issues/713)). 
 
 [[JsonSchemaGenerator]]: 
 
