@@ -14,7 +14,7 @@ Inherits from [[CodeGeneratorSettingsBase]]
 - **DateTimeType** (default: DateTime)
 - **TimeType** (default: TimeSpan)
 - **TimeSpanType** (default: TimeSpan)
-- **ArrayType** (default: ObservableCollection)
+- **ArrayType** (default: Collection)
 - **DictionaryType** (default: Dictionary)
 - **GenerateImmutableArrayProperties**
 - **GenerateImmutableDictionaryProperties**
