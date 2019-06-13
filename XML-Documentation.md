@@ -6,13 +6,6 @@ The XML Documentation reader uses reflection to support multiple platforms in a 
 - System.IO.Path
 - System.Xml.XPath.Extensions
 
-## .NET Core
-
-To make the required types available in a .NET Core process (i.e. in your ASP.NET Core application), you may need to install the following NuGet packages: 
-
-- [System.IO.FileSystem](https://www.nuget.org/packages/System.IO.FileSystem/)
-- [System.Xml.XPath.XDocument](https://www.nuget.org/packages/System.Xml.XPath.XDocument/)
-
 ## Define examples
 
 The schema example object can be set with the `example` xml docs: 
@@ -95,3 +88,12 @@ public class ExampleAttributeProvider : IAttributeProvider
     }
 }
 ```
+
+## Possible issues
+
+### .NET Core
+
+To make the required types available in a .NET Core process (i.e. in your ASP.NET Core application), you may need to install the following NuGet packages: 
+
+- [System.IO.FileSystem](https://www.nuget.org/packages/System.IO.FileSystem/)
+- [System.Xml.XPath.XDocument](https://www.nuget.org/packages/System.Xml.XPath.XDocument/)
