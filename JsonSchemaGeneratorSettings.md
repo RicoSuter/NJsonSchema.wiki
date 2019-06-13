@@ -6,11 +6,14 @@ Settings for the [[JsonSchemaGenerator]].
 
 **Properties:** 
 
-- **SerializerSettings**
+JSON shape:
 
+- **SerializerSettings**
 - **ExcludedTypeNames** 
 - **IgnoreObsoleteProperties** 
 - **GenerateEnumMappingDescription**
+
+Type handling
 
 - **DefaultReferenceTypeNullHandling**
 - **DefaultDictionaryValueReferenceTypeNullHandling**
@@ -18,21 +21,27 @@ Settings for the [[JsonSchemaGenerator]].
 * **FlattenInheritanceHierarchy:** Value indicating whether to flatten the inheritance hierarchy instead of using `allOf` to describe inheritance (default: false).
 - **GenerateAbstractProperties**
 
-- **GenerateXmlObjects** 
-- **GenerateExamples**
-- **GenerateCustomNullableProperties** 
-- **AlwaysAllowAdditionalObjectProperties** 
+Transformations
 
 - TypeMappers 
 - SchemaProcessors 
 - TypeNameGenerator 
 - SchemaNameGenerator 
 
+Special fields
+
+- **GenerateXmlObjects** 
+- **GenerateExamples**
+- **GenerateCustomNullableProperties** 
+- **AlwaysAllowAdditionalObjectProperties** 
+
+Internal
+
 - ReflectionService 
 - SchemaType (used in NSwag)
 - AllowReferencesWithProperties
 
-Obsolete: 
+Obsolete
 
 - **ContractResolver**
 - **DefaultEnumHandling:** The default enum handling (default: Integer).
