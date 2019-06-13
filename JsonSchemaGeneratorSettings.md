@@ -23,23 +23,23 @@ Type handling
 
 Transformations
 
-- TypeMappers 
-- SchemaProcessors 
-- TypeNameGenerator 
-- SchemaNameGenerator 
+- **TypeMappers**
+- **SchemaProcessors**
+- **TypeNameGenerator** 
+- **SchemaNameGenerator** 
 
 Special fields
 
 - **GenerateXmlObjects** 
-- **GenerateExamples**
+- [GenerateExamples](https://github.com/RicoSuter/NJsonSchema/wiki/XML-Documentation#define-examples)
 - **GenerateCustomNullableProperties** 
 - **AlwaysAllowAdditionalObjectProperties** 
 
 Internal
 
-- ReflectionService 
-- SchemaType (used in NSwag)
-- AllowReferencesWithProperties
+- **ReflectionService**
+- **SchemaType** (used in NSwag)
+- **AllowReferencesWithProperties**
 
 Obsolete
 
