@@ -17,7 +17,7 @@ To make the required types available in a .NET Core process (i.e. in your ASP.NE
 
 The schema example object can be set with the `example` xml docs: 
 
-```
+```csharp
 /// <example>
 /// { "name": "Smith" }
 /// </example>
