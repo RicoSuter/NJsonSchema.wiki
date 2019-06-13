@@ -1,6 +1,6 @@
 [Roadmap](https://github.com/NSwag/NSwag/wiki/Roadmap) | [[SDK Development|SDK Development]] | [[Contribute]]
 
-This also applies for DTO schemas in OpenAPI/Swagger documents generated with [NSwag](https://github.com/RicoSuter/NSwag).
+Most of the documentation also applies for DTO schemas in OpenAPI/Swagger documents generated with [NSwag](https://github.com/RicoSuter/NSwag).
 
 ## JSON Schema
 
