@@ -62,7 +62,7 @@ The `Name` of the `DisplayAttribute` attribute is used as property `title`.
 
 - `System.ComponentModel.DescriptionAttribute`
 - `System.ComponentModel.DataAnnotations.DisplayAttribute` (`Description` property)
-- C# XML Documentation
+- The `summary` tag of the [C# XML Documentation](https://github.com/RicoSuter/NJsonSchema/wiki/XML-Documentation)
 
 Sets the `description` field of the property. Wins over an existing XML documentation for the property. 
 
