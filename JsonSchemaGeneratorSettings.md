@@ -28,7 +28,7 @@ Transformations
 - **TypeNameGenerator** 
 - **SchemaNameGenerator** 
 
-Special fields
+Schema features
 
 - **GenerateXmlObjects** 
 - [GenerateExamples](https://github.com/RicoSuter/NJsonSchema/wiki/XML-Documentation#define-examples)
