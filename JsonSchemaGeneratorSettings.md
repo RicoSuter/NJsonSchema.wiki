@@ -41,7 +41,7 @@ Internal
 - **SchemaType** (used in NSwag)
 - **AllowReferencesWithProperties**
 
-Obsolete
+Obsolete (should be controlled with the SerializerSettings property)
 
 - **ContractResolver**
 - **DefaultEnumHandling:** The default enum handling (default: Integer).
