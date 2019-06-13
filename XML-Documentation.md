@@ -13,6 +13,19 @@ To make the required types available in a .NET Core process (i.e. in your ASP.NE
 - [System.IO.FileSystem](https://www.nuget.org/packages/System.IO.FileSystem/)
 - [System.Xml.XPath.XDocument](https://www.nuget.org/packages/System.Xml.XPath.XDocument/)
 
+## Define examples
+
+The schema example object can be set with the `example` xml docs: 
+
+```
+/// <example>
+/// { "name": "Smith" }
+/// </example>
+public class Person
+{
+    public string Name { get; set; }
+```
+
 ## Custom XML Documentation
 It is possible to add custom XML Documentation processing using a custom Contract Resolver as follows:
 
