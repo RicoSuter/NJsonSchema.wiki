@@ -31,7 +31,7 @@ Because integer enums cannot preserve the original enum names, we added the sett
 
 ## Enum names and descriptions
 
-The JSON Schema's `enum` property only contains a list of values (which are transferred over the wire) and cannot describe the names of the values. This is why this library introduces another custom property `x-enumNames`: This property always holds the original enum name (e.g. `Male` instead of `5`). To change the serialized value use the `EnumMemberAttribute`: 
+The JSON Schema's `enum` property only contains a list of values (which are transferred over the wire) and cannot describe the names of the values. This is why this library introduces another custom property `x-enumNames`: This property always holds the original enum name (e.g. `Male` instead of `5`). To change the serialized value use the [EnumMemberAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.serialization.enummemberattribute): 
 
 ```csharp
 [JsonConverter(typeof(StringEnumConverter))]
