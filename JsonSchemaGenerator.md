@@ -72,15 +72,15 @@ See [Define examples](https://github.com/RicoSuter/NJsonSchema/wiki/XML-Document
 
 ### Define required properties
 
-- [`[System.ComponentModel.DataAnnotations.Required]`](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.requiredattribute)
+- [`System.ComponentModel.DataAnnotations.RequiredAttribute`](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.requiredattribute)
 
 Adds the property to the list of required properties and defines the property as not nullable. 
 
-- [`[Newtonsoft.Json.JsonProperty]`](https://www.newtonsoft.com/json/help/html/T_Newtonsoft_Json_JsonPropertyAttribute.htm)
+- [`Newtonsoft.Json.JsonPropertyAttribute`](https://www.newtonsoft.com/json/help/html/T_Newtonsoft_Json_JsonPropertyAttribute.htm)
 
 Additionally the `NullValueHandling` property of the `JsonPropertyAttribute` defines whether the property is required (`AllowNull` or `Always`) or allows null (`AllowNull`). 
 
-- `[System.Runtime.Serialization.DataMember(IsRequired = true)]`
+- [`[System.Runtime.Serialization.DataMember(IsRequired = true)]`](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.serialization.datamemberattribute)
 
 Sets the property to required (must be defined) but does not change nullability, i.e. a reference type is still nullable. Use an additional `[Required]` attribute to make the property not nullable.
 
