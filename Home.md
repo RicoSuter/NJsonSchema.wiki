@@ -19,8 +19,8 @@ NuGet Package: **NJsonSchema**
 
 Topics: 
 
-- [[XML Documentation]]: Loading C# code documentation. 
 - [[Enums]]: Control string and integer handling. 
+- [[XML Documentation]]: Loading C# code documentation. 
 - [[Inheritance]] with Swagger or OpenAPI discriminators. 
 
 ### Customizations
