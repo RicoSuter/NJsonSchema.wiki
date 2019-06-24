@@ -10,7 +10,7 @@ public void ConfigureServices(IServiceCollection services)
             options.SerializerSettings.Converters.Add(new StringEnumConverter()));
 ```
 
-### Integer vs string enumerations
+## Integer vs string enumerations
 
 JSON Schema supports integer and string enumerations. In Json.NET, enums are serialized as integer by default. However you can mark a property with the `JsonConverterAttribute` so that it is serialized as string. NJsonSchema looks for these attributes and generates the enum JSON Schema respecting this attribute: 
 
