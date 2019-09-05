@@ -26,7 +26,7 @@ Inherits from [[CodeGeneratorSettingsBase]]
 
 For example, you can implement the following class and set the method to `MyNamespace.SerializerSettings.TransformSettings`: 
 
-```
+```csharp
 namespace MyNamespace
 {
     internal static class SerializerSettings
