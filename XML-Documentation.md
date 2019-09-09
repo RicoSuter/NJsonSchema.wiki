@@ -23,6 +23,12 @@ The XML Documentation reader uses reflection to support multiple platforms in a 
 - System.IO.Path
 - System.Xml.XPath.Extensions
 
+For examples to be shown on the Swagger UI you must turn off the AllowNullableBodyParameters. Example:
+
+```cs
+settings.GeneratorSettings.AllowNullableBodyParameters = false;
+```
+
 ### .NET Core
 
 To make the required types available in a .NET Core process (i.e. in your ASP.NET Core application), you may need to install the following NuGet packages: 
