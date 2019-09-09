@@ -23,7 +23,7 @@ The XML Documentation reader uses reflection to support multiple platforms in a 
 - System.IO.Path
 - System.Xml.XPath.Extensions
 
-For examples to be shown on the Swagger UI you must turn off the AllowNullableBodyParameters. Example:
+For examples to be shown on the Swagger UI you must turn off the AllowNullableBodyParameters. If you do not turn it off, the only example you will get is a null/empty example. Example:
 
 ```cs
 settings.GeneratorSettings.AllowNullableBodyParameters = false;
