@@ -7,10 +7,10 @@ Type mappers allow you to generate a custom JSON Schema for a given .NET type.
 ```csharp
 var schema = JsonSchema.FromType<Person>(new JsonSchemaGeneratorSettings
 {
-	TypeMappers =
-	{
-		new PrimitiveTypeMapper(typeof(NodaTime), s => s.Type = JsonObjectType.String)
-	}
+  TypeMappers =
+  {
+    new PrimitiveTypeMapper(typeof(NodaTime), s => s.Type = JsonObjectType.String)
+  }
 });
 ```
 ## Object type mapper
@@ -20,24 +20,24 @@ var schema = JsonSchema.FromType<Person>(new JsonSchemaGeneratorSettings
 ```csharp
 var schema = JsonSchema.FromType<Person>(new JsonSchemaGeneratorSettings
 {
-	TypeMappers =
-	{
-		new ObjectTypeMapper(typeof(MyType), new JsonSchema
-			{
-				Type = JsonObjectType.Object,
-				Properties =
-				{
-					{
-						"Prop",
-						new JsonProperty
-						{
-							IsRequired = true,
-							Type = JsonObjectType.String
-						}
-					}
-				}
-			}
-		)
-	}
+  TypeMappers =
+  {
+    new ObjectTypeMapper(typeof(MyType), new JsonSchema
+      {
+        Type = JsonObjectType.Object,
+        Properties =
+        {
+          {
+            "Prop",
+            new JsonProperty
+            {
+              IsRequired = true,
+              Type = JsonObjectType.String
+            }
+          }
+        }
+      }
+    )
+  }
 });
 ```
