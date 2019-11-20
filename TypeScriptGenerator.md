@@ -1,7 +1,7 @@
 - **Package:** NJsonSchema.CodeGeneration
 - **Settings:** [[TypeScriptGeneratorSettings]]
 
-The `CSharpGenerator` class generates TypeScript interfaces from a given JSON Schema: 
+The `TypeScriptGenerator` class generates TypeScript interfaces from a given JSON Schema: 
 
 ```cs
 var schema = JsonSchema.FromType<Person>();
