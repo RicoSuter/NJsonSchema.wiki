@@ -2,6 +2,8 @@ The [[JsonSchemaGenerator]] automatically loads .NET XML Documentation files to 
 
 The XML file is searched in the directory of the type's assembly with the assembly file name but with the file extension `.xml`. This XML file is only generated when enabled in the project settings.
 
+With the `<include ` tag you can load common xml code from a file, see https://blog.rsuter.com/how-to-write-detailed-c-xml-documentation-and-still-keep-the-source-code-clean/
+
 ## Define examples
 
 The schema example object can be set with the `example` xml docs: 
