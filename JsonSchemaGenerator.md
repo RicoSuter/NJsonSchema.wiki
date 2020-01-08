@@ -30,6 +30,8 @@ generator.Generate(typeof(MyAdditionalType), resolver); // will be added to sche
 
 ## Provided NJsonSchema attributes
 
+[List of all attributes](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?namespace=NJsonSchema.Annotations&assembly=netstandard-2.0&tab=types)
+
 - [JsonSchemaAbstractAttribute](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Annotations/JsonSchemaAbstractAttribute.cs): Controls/overrides how to generate the `x-abstract` property
 - [JsonSchemaAttribute](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Annotations/JsonSchemaAttribute.cs): Override the JSON Schema `type` and `format` for the given type
     - [JsonSchemaDateAttribute](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Annotations/JsonSchemaDateAttribute.cs)
