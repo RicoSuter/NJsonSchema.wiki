@@ -37,3 +37,13 @@ To make the required types available in a .NET Core process (i.e. in your ASP.NE
 
 - [System.IO.FileSystem](https://www.nuget.org/packages/System.IO.FileSystem/)
 - [System.Xml.XPath.XDocument](https://www.nuget.org/packages/System.Xml.XPath.XDocument/)
+
+If you are using .net core 3.0 or later and enabled `<PublishTrimmed>true</PublishTrimmed>` in your .csproj, those types can be trimmed, resulting in a schema with missing XML docs (for example, a swagger.json or a swagger-ui without docs, despite the .xml file being present). To avoid that, include the following assemblies as a "trimmer root":
+
+```xml
+  <ItemGroup>
+    <TrimmerRootAssembly Include="System.IO.FileSystem" />
+    <TrimmerRootAssembly Include="System.Xml.XPath.XDocument" />
+    <TrimmerRootAssembly Include="System.Xml.Linq" />
+  </ItemGroup>
+```
