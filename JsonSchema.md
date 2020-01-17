@@ -1,5 +1,5 @@
 - Package: **NJsonSchema**
-- Type: **NJsonSchema.JsonSchema**
+- Type: [NJsonSchema.JsonSchema](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.JsonSchema&namespace=NJsonSchema&assembly=netstandard-2.0)
 
 The `JsonSchema` class can be used as follows: 
 
