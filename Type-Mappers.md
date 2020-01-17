@@ -13,6 +13,9 @@ var schema = JsonSchema.FromType<Person>(new JsonSchemaGeneratorSettings
   }
 });
 ```
+
+[NJsonSchema.Generation.TypeMappers.PrimitiveTypeMapper](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.Generation.TypeMappers.PrimitiveTypeMapper&namespace=NJsonSchema.Generation.TypeMappers&assembly=netstandard-2.0)
+
 ## Object type mapper
 
 **Example:** Generate a custom object JSON Schema for the .NET type `MyType`: 
@@ -41,3 +44,5 @@ var schema = JsonSchema.FromType<Person>(new JsonSchemaGeneratorSettings
   }
 });
 ```
+
+[NJsonSchema.Generation.TypeMappers.ObjectTypeMapper](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.Generation.TypeMappers.ObjectTypeMapper&namespace=NJsonSchema.Generation.TypeMappers&assembly=netstandard-2.0)
