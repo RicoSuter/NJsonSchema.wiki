@@ -1,3 +1,6 @@
+- Package: **NJsonSchema**
+- Type: [NJsonSchema.JsonSchema](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.Validation.JsonSchemaValidator&namespace=NJsonSchema.Validation&assembly=netstandard-2.0)
+
 Usage: 
 
 ```csharp
