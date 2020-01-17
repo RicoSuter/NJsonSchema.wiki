@@ -1,5 +1,5 @@
-Package: **NJsonSchema**
-Type: **NJsonSchema.JsonSchema**
+- Package: **NJsonSchema**
+- Type: **NJsonSchema.JsonSchema**
 
 The `JsonSchema` class can be used as follows: 
 
