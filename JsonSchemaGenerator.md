@@ -1,4 +1,5 @@
 - **Package:** NJsonSchema
+- **Type:** [NJsonSchema.Generation.JsonSchemaGenerator](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.Generation.JsonSchemaGenerator&namespace=NJsonSchema.Generation&assembly=netstandard-2.0)
 - **Settings:** [[JsonSchemaGeneratorSettings]]
 
 The `JsonSchemaGenerator` creates a [[JsonSchema]] (or Swagger/OpenAPI model schema) from a given C# type via reflection and the Newtonsoft.Json contract resolver: 
