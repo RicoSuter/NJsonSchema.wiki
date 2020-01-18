@@ -1,20 +1,9 @@
 - **Package:** NJsonSchema.CodeGeneration
-- **Class:** [CodeGeneratorSettingsBase.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema.CodeGeneration/CodeGeneratorSettingsBase.cs) 
+- **Type:** [NJsonSchema.CodeGeneration.CodeGeneratorSettingsBase](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema.CodeGeneration/versions/latest?type=NJsonSchema.CodeGeneration.CodeGeneratorSettingsBase&namespace=NJsonSchema.CodeGeneration&assembly=netstandard-2.0) 
 
 Base settings for the TypeScript and CSharp code generators. 
 
-**Properties:** 
-
-- **SchemaType** (JsonSchema | Swagger2 | OpenApi3)
-- **NullHandling** 
-- **GenerateDefaultValues** (default: true)
-- **TypeNameGenerator**
-- **TemplateFactory**
-- **ExcludedTypeNames**
-- **PropertyNameGenerator** 
-- **TypeNameGenerator**
-- **EnumNameGenerator**
-- **TemplateDirectory**
+[List of setting properties](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema.CodeGeneration/versions/latest?type=NJsonSchema.CodeGeneration.CodeGeneratorSettingsBase&namespace=NJsonSchema.CodeGeneration&assembly=netstandard-2.0) 
 
 **Base settings for:**
 
