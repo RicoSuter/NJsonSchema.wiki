@@ -1,6 +1,6 @@
 - **Package:** NJsonSchema
+- **Type:** [NJsonSchema.Generation.JsonSchemaGeneratorSettings](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.Generation.JsonSchemaGeneratorSettings&namespace=NJsonSchema.Generation&assembly=netstandard-2.0)
 - **Settings for:** [[JsonSchemaGenerator]]
-- **Class:** [JsonSchemaGeneratorSettings.cs](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Generation/JsonSchemaGeneratorSettings.cs)
 
 Settings for the [[JsonSchemaGenerator]]. 
 
