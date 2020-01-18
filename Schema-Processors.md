@@ -1,3 +1,4 @@
+- **Package:** NJsonSchema
 - **Type:** [NJsonSchema.Generation.ISchemaProcessor](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.Generation.ISchemaProcessor&namespace=NJsonSchema.Generation&assembly=netstandard-2.0)
 
 With a schema processor, you can modify each generated schema after it has been generated. 
