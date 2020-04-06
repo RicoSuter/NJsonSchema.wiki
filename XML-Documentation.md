@@ -15,7 +15,7 @@ public class Person
     public string Name { get; set; }
 ```
 
-## code readability tip
+## Code readability tip
 With the `<include ` tag you can load common xml code from a file, see https://blog.rsuter.com/how-to-write-detailed-c-xml-documentation-and-still-keep-the-source-code-clean/
 
 ## Possible issues
