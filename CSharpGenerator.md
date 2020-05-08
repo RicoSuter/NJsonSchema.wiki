@@ -9,3 +9,5 @@ var settings = new CSharpGeneratorSettings();
 var generator = new CSharpGenerator(schema, settings);
 var code = generator.GenerateFile();
 ```
+
+More information [about System.Text.Json support](https://github.com/RicoSuter/NJsonSchema/issues/1013).
