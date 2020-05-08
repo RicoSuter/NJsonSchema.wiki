@@ -29,7 +29,7 @@ generator.Generate(schema, typeof(MyRootType), resolver); // generate root schem
 generator.Generate(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
 ```
 
-More information about [System.Text.Json support](https://github.com/RicoSuter/NJsonSchema/issues/1014).
+More information [about System.Text.Json support](https://github.com/RicoSuter/NJsonSchema/issues/1014).
 
 ## Provided NJsonSchema attributes
 
