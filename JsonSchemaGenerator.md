@@ -29,6 +29,8 @@ generator.Generate(schema, typeof(MyRootType), resolver); // generate root schem
 generator.Generate(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
 ```
 
+[More information about System.Text.Json support.](https://github.com/RicoSuter/NJsonSchema/issues/1014)
+
 ## Provided NJsonSchema attributes
 
 [List of all attributes](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?namespace=NJsonSchema.Annotations&assembly=netstandard-2.0&tab=types)
