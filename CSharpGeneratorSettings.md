@@ -28,7 +28,7 @@ Inherits from [[CodeGeneratorSettingsBase]]
 - **GenerateImmutableDictionaryProperties:** Specifies whether to remove the setter for non-nullable dictionary properties (default: false).
 - **HandleReferences:** Use preserve references handling (All) in the JSON serializer (default: false).
 - **JsonSerializerSettingsTransformationMethod:** The name of a static method which is called to transform the `JsonSerializerSettings` used in the generated `ToJson()`/`FromJson()` methods, more info see below (default: `null`).
-- **GenerateJsonMethods:** Specifies whether to render ToJson() and FromJson() methods for DTOs (default: true).
+- **GenerateJsonMethods:** Specifies whether to render ToJson() and FromJson() methods for DTOs (default: false).
 - **EnforceFlagEnums:** Specifies whether enums should be always generated as bit flags (default: false).
 - **InlineNamedDictionaries:** Inline named dictionaries (default: false).
 - **GenerateOptionalPropertiesAsNullable:** Value indicating whether optional schema properties (not required) are generated as nullable properties (default: false).
