@@ -1,5 +1,5 @@
 - **Package:** NJsonSchema
-- **Type:** [NJsonSchema.SampleJsonSchemaGenerator](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.SampleJsonSchemaGenerator&namespace=NJsonSchema.Generation&assembly=netstandard-2.0)
+- **Type:** [NJsonSchema.Generation.SampleJsonSchemaGenerator](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema/versions/latest?type=NJsonSchema.Generation.SampleJsonSchemaGenerator&namespace=NJsonSchema.Generation&assembly=netstandard-2.0)
 
 The `SampleJsonSchemaGenerator` generates a [[JSON Schema|JsonSchema]] from sample JSON data.
 
