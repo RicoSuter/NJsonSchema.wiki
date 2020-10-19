@@ -17,25 +17,29 @@ The sample extended classes `ExtendedClasses`: `Person,Car`
 
 The sample `ExtensionCode` for the extended classes: 
 
-	import generated = require("serviceClient");
-	// import generated from './serviceClient'; // also allowed
-	// import * as generated from './serviceClient'; // also allowed
+```ts
+import generated = require("serviceClient");
+// import generated from './serviceClient'; // also allowed
+// import * as generated from './serviceClient'; // also allowed
 
-	class Person extends generated.Person {
-		get name() {
-			return this.firstName + " " + this.lastName;
-		}
-	}
-	
-	class Car extends generated.Car {
-			
-	}
+class Person extends generated.Person {
+    get name() {
+        return this.firstName + " " + this.lastName;
+    }
+}
+
+class Car extends generated.Car {
+        
+}
+```
 
 **Important:** Classes which are defined as `ExtendedClasses` are parsed and the class body is copied into the generated class. The class signature (i.e. `class Person extends generated.Person`) is ignored, only the body is copied. The rest of the code gets appended at the end of the file. Imports (except the `generated` import and imports which end with `// ignore`) and references (i.e. `/// <reference path="..." />`) are inserted at the beginning of the generated code. 
 
 An import can be filtered out in the generated code with the `// ignore` comment: 
 
-    import { RequestOptionsArgs } from '@angular/http'; // ignore
+```ts
+import { RequestOptionsArgs } from '@angular/http'; // ignore
+```
 
 
 ## See also
