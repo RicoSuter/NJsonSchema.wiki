@@ -1,5 +1,5 @@
 - **Package:** NJsonSchema.CodeGeneration
-- **Type:** [NJsonSchema.CodeGeneration.TypeScript.TypeScriptGeneratorSettings](https://apiverse.io/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema.CodeGeneration.TypeScript/versions/latest?type=NJsonSchema.CodeGeneration.TypeScript.TypeScriptGeneratorSettings&namespace=NJsonSchema.CodeGeneration.TypeScript&assembly=netstandard-2.0) 
+- **Type:** [NJsonSchema.CodeGeneration.TypeScript.TypeScriptGeneratorSettings](https://apimundo.com/organizations/nuget-org/nuget-feeds/public/packages/NJsonSchema.CodeGeneration.TypeScript/versions/latest?type=NJsonSchema.CodeGeneration.TypeScript.TypeScriptGeneratorSettings&namespace=NJsonSchema.CodeGeneration.TypeScript&assembly=netstandard-2.0) 
 - **Settings for** [[TypeScriptGenerator]]
 - **Inherits from** [[CodeGeneratorSettingsBase]]
 
