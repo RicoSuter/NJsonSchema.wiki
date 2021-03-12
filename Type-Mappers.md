@@ -32,7 +32,7 @@ var schema = JsonSchema.FromType<Person>(new JsonSchemaGeneratorSettings
         {
           {
             "Prop",
-            new JsonProperty
+            new JsonSchemaProperty
             {
               IsRequired = true,
               Type = JsonObjectType.String
