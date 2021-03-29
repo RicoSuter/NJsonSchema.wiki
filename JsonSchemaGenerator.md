@@ -7,7 +7,7 @@ The `JsonSchemaGenerator` creates a [[JsonSchema]] (or Swagger/OpenAPI model sch
 ```cs
 var settings = new JsonSchemaGeneratorSettings();
 var generator = new JsonSchemaGenerator(settings);
-var schema = generator.Generate<Person>();
+var schema = generator.Generate(typeof(Person));
 ```
 
 The `JsonSchema.FromType()` method is a shortcut to use the `JsonSchemaGenerator`: 
