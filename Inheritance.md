@@ -28,6 +28,7 @@ public class Dog : Animal
 - Because of [an implementation detail](https://github.com/RSuter/NJsonSchema/blob/0f71480bdbd67c1ab2ae5584f8377a3cdd823e6b/src/NJsonSchema/Generation/JsonSchemaGenerator.cs#L574), you must define a `public` method when using the [`KnownType(String)`](https://docs.microsoft.com/en-gb/dotnet/api/system.runtime.serialization.knowntypeattribute.-ctor#Overloads) overload. 
 - It is recommended to **NOT** implement the discriminator property in your DTO class; if you implement it anyway, you can use it to retrieve the discriminator for deserialized objects, but it will be ignored when serializing the objects (see PR [#718](https://github.com/RSuter/NJsonSchema/pull/718))
 - Since the handling of inheritance differ between JSON Schema and Swagger/OpenAPI 3, some `allOf`/`oneOf` construct **may not** validate properly in pure JSON Schema validator, this is by-design (see [#13](https://github.com/RicoSuter/NJsonSchema/issues/13#issuecomment-700544319) and [#302](https://github.com/RicoSuter/NJsonSchema/issues/302))
+- If the JsonConverter does't work it may be because you may have forgot to add .AddNewtonsoftJson() method at the end of the AddControllersWithViews() from Microsoft.AspNetCore.Mvc.NewtonsoftJson package
 
 An instance of `Container` is then serialized to the following JSON: 
 
