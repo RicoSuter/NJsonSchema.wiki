@@ -29,7 +29,9 @@ generator.Generate(schema, typeof(MyRootType), resolver); // generate root schem
 generator.Generate(typeof(MyAdditionalType), resolver); // will be added to schema.Definitions
 ```
 
-More information [about System.Text.Json support](https://github.com/RicoSuter/NJsonSchema/issues/1014).
+## System.Text.Json vs Newtonsoft.Json
+
+By default the `JsonSchemaGenerator` uses the Newtonsoft.Json library rules to generate JSON Schemas. In order to use System.Text.Json rules you just have to set `SerializerSettings` (Newtonsoft) to `null` in the `JsonSchemaGeneratorSettings` object and provide a System.Text.Json options object in `SerializerOptions` instead.
 
 ## Provided NJsonSchema attributes
 
@@ -47,10 +49,6 @@ More information [about System.Text.Json support](https://github.com/RicoSuter/N
 - [MultipleOfAttribute](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Annotations/MultipleOfAttribute.cs)
 - [CanBeNullAttribute](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Annotations/CanBeNullAttribute.cs)
 - [NotNullAttribute](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Annotations/NotNullAttribute.cs)
-
-## System.Text.Json vs Newtonsoft.Json
-
-By default the `JsonSchemaGenerator` uses the Newtonsoft.Json library rules to generate JSON Schemas. In order to use System.Text.Json rules you just have to set `SerializerSettings` (Newtonsoft) to `null` in the `JsonSchemaGeneratorSettings` object and provide a System.Text.Json options object in `SerializerOptions` instead.
 
 ## Supported C# attributes/annotations
 
