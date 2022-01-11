@@ -21,7 +21,7 @@ Inherits from [[CodeGeneratorSettingsBase]]
 - **ArrayBaseType:** The generic array .NET type (default: 'Collection').
 - **DictionaryBaseType:** The generic dictionary .NET type (default: 'Dictionary').
 - **ClassStyle:** The CSharp class style, `Poco` or `Inpc`, i.e. Plain Old CLR Object or INotifyPropertyChanged (default: 'Poco').
-- **JsonLibray:** The CSharp JSON library to use (default: 'NewtonsoftJson', 'SystemTextJson' is experimental/not complete).
+- **JsonLibrary:** The CSharp JSON library to use (default: 'NewtonsoftJson', 'SystemTextJson' is experimental/not complete).
 - **TypeAccessModifier:** The DTO class/enum access modifier (default: 'public').
 - **PropertySetterAccessModifier:** The access modifier of property setters (default: '')
 - **JsonConverters:** Specifies the custom Json.NET converter types (optional, comma separated).
