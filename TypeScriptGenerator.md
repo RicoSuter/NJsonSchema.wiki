@@ -11,7 +11,7 @@ var code = generator.GenerateFile();
 
 ## Extended classes and extension code
 
-Generated TypeScript classes can be extended with additional code (same functionality as partial classes in C#). To do so, specify all classes to extend in the `ExtendedClasses` setting. Now the extended classes can be implemented in an additional file which will be parsed and the copied into the generated code. This file or code can be specified using the `ExtendedCode` setting. 
+Generated TypeScript classes can be extended with additional code (same functionality as partial classes in C#). To do so, specify all classes to extend in the `ExtendedClasses` setting. Now the extended classes can be implemented in an additional file which will be parsed and the copied into the generated code. This file or code can be specified using the `ExtensionCode` setting. 
 
 The sample extended classes `ExtendedClasses`: `Person,Car`
 
