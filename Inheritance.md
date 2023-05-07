@@ -1,5 +1,7 @@
 NJsonSchema supports inheritance for JSON Schema/Swagger/OpenAPI 3 and C#/TypeScript code generation. For inheritance to work, the serialized JSON object must contain a discriminator field which identifies the actual subclass: The base class needs to add this field during serialization and select the correct type during deserialization. The generated JSON Schema must specify this discriminator field so that the correct deserialization logic can be generated. 
 
+**A version for System.Text.Json of the attributes and converters can be found here (for now they need to be copied): https://github.com/RicoSuter/NJsonSchema/tree/master/src/NJsonSchema.Tests/Generation/SystemTextJson**
+
 ### Declare inheritance
 
 In your source C# base classes where the schema is generated from and which are used for serialization, you need to add the [JsonInheritanceConverter](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Converters/JsonInheritanceConverter.cs) (from the NJsonSchema package or implemented in your own code) and `KnownTypeAttribute`s: 
