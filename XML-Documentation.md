@@ -16,7 +16,7 @@ public class Person
 ```
 
 ## Code readability tip
-With the `<include ` tag you can load common xml code from a file, see https://blog.rsuter.com/how-to-write-detailed-c-xml-documentation-and-still-keep-the-source-code-clean/
+With the `<include ` tag you can load common xml code from a file, read [this article for more information](https://blog.rsuter.com/how-to-write-detailed-c-xml-documentation-and-still-keep-the-source-code-clean/).
 
 ## Possible issues
 
