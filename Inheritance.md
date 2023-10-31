@@ -2,7 +2,7 @@ NJsonSchema supports inheritance for JSON Schema/Swagger/OpenAPI 3 and C#/TypeSc
 
 The following implementations are supported:
 
-- [JsonDerivedTypeAttribute from System.Text.Json](https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/polymorphism)
+- [JsonDerivedTypeAttribute](https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/polymorphism) from System.Text.Json
 - Custom System.Text.Json converter [JsonInheritanceConverter](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Converters/JsonInheritanceConverter.cs)
 - Custom Newtonsoft.Json converter [JsonInheritanceConverter](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema.NewtonsoftJson/Converters/JsonInheritanceConverter.cs) (sample below)
 
