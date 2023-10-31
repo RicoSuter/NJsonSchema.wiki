@@ -1,6 +1,10 @@
 NJsonSchema supports inheritance for JSON Schema/Swagger/OpenAPI 3 and C#/TypeScript code generation. For inheritance to work, the serialized JSON object must contain a discriminator field which identifies the actual subclass: The base class needs to add this field during serialization and select the correct type during deserialization. The generated JSON Schema must specify this discriminator field so that the correct deserialization logic can be generated. 
 
-**A version for System.Text.Json of the attributes and converters can be found here (for now they need to be copied): https://github.com/RicoSuter/NJsonSchema/tree/master/src/NJsonSchema.Tests/Generation/SystemTextJson**
+The following implementations are supported:
+
+- [JsonDerivedTypeAttribute from System.Text.Json](https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/polymorphism)
+- Custom System.Text.Json converter [JsonInheritanceConverter](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Converters/JsonInheritanceConverter.cs)
+- Custom Newtonsoft.Json converter [JsonInheritanceConverter](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema.NewtonsoftJson/Converters/JsonInheritanceConverter.cs) (sample below)
 
 ### Declare inheritance
 
