@@ -6,6 +6,8 @@ The following implementations are supported:
 - Custom System.Text.Json converter [JsonInheritanceConverter](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema/Converters/JsonInheritanceConverter.cs)
 - Custom Newtonsoft.Json converter [JsonInheritanceConverter](https://github.com/RicoSuter/NJsonSchema/blob/master/src/NJsonSchema.NewtonsoftJson/Converters/JsonInheritanceConverter.cs) (sample below)
 
+You can also inherit from the `JsonInheritanceConverter` classes and customize the methods.
+
 ### Declare inheritance
 
 In your source C# base classes where the schema is generated from and which are used for serialization, you need to add the [JsonInheritanceConverter](https://github.com/NJsonSchema/NJsonSchema/blob/master/src/NJsonSchema/Converters/JsonInheritanceConverter.cs) (from the NJsonSchema package or implemented in your own code) and `KnownTypeAttribute`s: 
