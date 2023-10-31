@@ -5,7 +5,8 @@ The enums in JSON Schema are only used to validate JSON data. This is why you ca
 ```csharp
 public void ConfigureServices(IServiceCollection services)
 {
-    services.AddMvc()
+    services
+        .AddMvc()
         .AddJsonOptions(options => 
             options.SerializerSettings.Converters.Add(new StringEnumConverter()));
 ```
