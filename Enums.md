@@ -65,5 +65,3 @@ NJsonSchema supports flags enums. Because this feature is not natively supported
 - Generates DTOs with [Flags] attribute when the setting `EnforceFlagEnums` or `x-enumFlags` is set to `true`
 
 This feature is currently not supported in the [[TypeScriptGenerator]], for more information see [#719](https://github.com/RSuter/NJsonSchema/issues/719)
-
-TODO: Update wiki with explanation here: https://github.com/RSuter/NSwag/issues/1234#issuecomment-470519135
