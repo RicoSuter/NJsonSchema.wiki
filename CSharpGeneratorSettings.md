@@ -9,7 +9,7 @@ ___
 | Property                              | Description                                                                                | Default Value |
 |---------------------------------------|--------------------------------------------------------------------------------------------|---------------|
 | Namespace                             | Namespace of the generated classes                                                         | 'MyNamespace' |
-| ClassStyle                            | The CSharp class style, `Poco` or `Inpc`,<br/>i.e. Plain Old CLR Object or INotifyPropertyChanged | 'Poco'     |
+| ClassStyle                            | The CSharp class style, `Poco`,`Inpc`, `Prims` or `Record`,<br/>i.e. Plain Old CLR Object,INotifyPropertyChanged, an implementation of the Prism base class or read only POCOs (Plain Old C# Objects) | 'Poco'     |
 | TypeAccessModifier                    | The access modifier for DTO classes and enums                                              | 'public'      |
 | PropertySetterAccessModifier         | The access modifier for property setters                                                    | ''            |
 | JsonConverters                        | Custom Json.NET converter types (optional, comma separated)                                |               |
