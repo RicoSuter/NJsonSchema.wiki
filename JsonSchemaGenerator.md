@@ -5,7 +5,7 @@
 The `JsonSchemaGenerator` creates a [[JsonSchema]] (or Swagger/OpenAPI model schema) from a given C# type via reflection and the Newtonsoft.Json contract resolver: 
 
 ```cs
-var settings = new JsonSchemaGeneratorSettings();
+var settings = new NewtonsoftJsonSchemaGeneratorSettings();
 var generator = new JsonSchemaGenerator(settings);
 var schema = generator.Generate(typeof(Person));
 ```
