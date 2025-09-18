@@ -7,7 +7,7 @@
 
 **Properties:**
 
-- **TypeScriptVersion** (default: 1.8): Specifies the target TypeScript version (controls whether to generate `readonly` keywords and additional typings for strict null-checks). 
+- **TypeScriptVersion** (default/minimum: 4.3): Specifies the target TypeScript version (controls whether to generate `readonly` keywords and additional typings for strict null-checks). 
 - **TypeStyle:** 
     - `Interface`: Generates interfaces
     - `Class` (default): Generates classes (lower camel cased fields, correct date handling, default values, extendable)
